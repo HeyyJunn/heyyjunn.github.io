@@ -2616,7 +2616,7 @@
       "categories": [
         "React.JS"
       ],
-      "content_hash": "sha256:0fe8a5885e752dc0929803d26f477f16e32e22aa071c06f6d04253a2601a3850",
+      "content_hash": "sha256:52a839f181fe2c4f85d2df2f6b14af7b61ac3e54382c7e1c627dbcaf84fb51eb",
       "images": {
         "https://velog.velcdn.com/images/ilwha/post/9be990da-cdc1-4943-b837-903977731f2a/image.png": {
           "content_type": "image/png",
@@ -2637,12 +2637,12 @@
           "size": 47936
         }
       },
-      "metadata_hash": "sha256:56da3ac2ae0c8ccaae441c09ed64013d378f0b17181c11c485bd19ddf6291a55",
+      "metadata_hash": "sha256:94001ff61dd663942a4e548db6a206365524e923626e577c406309c86faba842",
       "post_path": "_posts/2025-01-26-React.JS-Mini-Project-Todo-List.md",
       "published_at": "2025-01-25T17:59:28.475Z",
-      "rendered_sha256": "sha256:526f2807453bdbc748438017133cfb99594dc875611fd8251cd22c1fabb1cf38",
+      "rendered_sha256": "sha256:3fe089f21af1c2554ba5324e35ada743882a5ed58178236a7d3b339b1996a876",
       "source_slug": "React.JS-Mini-Project-Todo-List",
-      "source_updated_at": "2026-11-24T14:07:43.579Z",
+      "source_updated_at": "2026-11-28T19:06:38.150Z",
       "source_url": "https://velog.io/@ilwha/React.JS-Mini-Project-Todo-List",
       "thumbnail": {
         "content_type": "image/jpeg",
