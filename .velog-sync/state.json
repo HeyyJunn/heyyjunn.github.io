@@ -2204,14 +2204,14 @@
       "categories": [
         "Java"
       ],
-      "content_hash": "sha256:dc0cc19fd637c747fe98cff7cec52dcb98b4db5f249ece1a9d980ca2e737240a",
+      "content_hash": "sha256:44923c8b8ce3d386e69a91069c7bc9c04366c78045af1a3c61367e6a6e9e9295",
       "images": {},
-      "metadata_hash": "sha256:aa83793e8b03f048bdcd78c92075dd8c8c8505a8bb974afd7c412f975f59a353",
+      "metadata_hash": "sha256:bbac82d7f7e1d8943a7b73364f15049df19716f9cec076c42c01f3190b39d5c0",
       "post_path": "_posts/2025-03-18-Java-Object-Class-Immutable-Object.md",
       "published_at": "2025-03-18T09:56:00.530Z",
-      "rendered_sha256": "sha256:921f37d94e04a1e166d5fe27b1ef118bac8e863a53b51784ee4105d578bb3c00",
+      "rendered_sha256": "sha256:052deb4ad1eccd67249e9a352e80348f191d3dd5a864c95518ece45302dff652",
       "source_slug": "Java-Object-Class-Immutable-Object",
-      "source_updated_at": "2026-11-21T11:19:55.999Z",
+      "source_updated_at": "2026-11-28T22:43:04.167Z",
       "source_url": "https://velog.io/@ilwha/Java-Object-Class-Immutable-Object",
       "thumbnail": {
         "content_type": "image/jpeg",
