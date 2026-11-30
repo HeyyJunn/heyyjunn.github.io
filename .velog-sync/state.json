@@ -1195,7 +1195,7 @@
     "7d4c85ee-4617-427a-8666-f6e98067001e": {
       "body_source": "graphql",
       "categories": [],
-      "content_hash": "sha256:00a1148e9d4d4afb3c200f2bd8ce1c9942d93e403cae1d8a9b28ef03e1dcf965",
+      "content_hash": "sha256:efb43d31604f4106a606938f2cca1dfe28f0240fdc1de514b05712c834c30eb0",
       "images": {
         "https://velog.velcdn.com/images/heyyjunn/post/03d253ab-bb60-4372-a1ed-3444f65f97c9/image.png": {
           "content_type": "image/png",
@@ -1210,12 +1210,12 @@
           "size": 73275
         }
       },
-      "metadata_hash": "sha256:3c6bc66c15b01589db1c794bebb16df855706b958d92b72239f3b70fb047e200",
+      "metadata_hash": "sha256:35a6eceeff5647802a3d40a4b717de5875c27eac12b8bed8cb377405b23fa675",
       "post_path": "_posts/2026-09-09-대외활동-멋쟁이사자처럼백엔드-크로스오버-과제-API-설계-고민기록-Spring-Boot.md",
       "published_at": "2026-09-09T09:22:33.775Z",
-      "rendered_sha256": "sha256:1a64e4b6b440bba3fabb7d4a1b41fb0e9366fe548773f9ab939adab1fae9a915",
+      "rendered_sha256": "sha256:8507750dd6ac4f87e0ce2afd604d5334ac1ca4a7bf0262f85e229806078df564",
       "source_slug": "대외활동-멋쟁이사자처럼백엔드-크로스오버-과제-API-설계-고민기록-Spring-Boot",
-      "source_updated_at": "2026-11-21T20:36:30.644Z",
+      "source_updated_at": "2026-11-30T11:48:28.288Z",
       "source_url": "https://velog.io/@ilwha/%EB%8C%80%EC%99%B8%ED%99%9C%EB%8F%99-%EB%A9%8B%EC%9F%81%EC%9D%B4%EC%82%AC%EC%9E%90%EC%B2%98%EB%9F%BC%EB%B0%B1%EC%97%94%EB%93%9C-%ED%81%AC%EB%A1%9C%EC%8A%A4%EC%98%A4%EB%B2%84-%EA%B3%BC%EC%A0%9C-API-%EC%84%A4%EA%B3%84-%EA%B3%A0%EB%AF%BC%EA%B8%B0%EB%A1%9D-Spring-Boot",
       "thumbnail": {
         "content_type": "image/png",
