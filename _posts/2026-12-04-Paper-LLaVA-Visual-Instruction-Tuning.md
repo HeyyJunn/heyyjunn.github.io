@@ -1,7 +1,7 @@
 ---
 title: "[Paper] LLaVA: Visual Instruction Tuning"
 date: 2026-12-04 05:22:50 +0900
-last_modified_at: 2026-12-04 05:22:50 +0900
+last_modified_at: 2026-12-04 05:29:52 +0900
 categories:
   - "Paper"
 thumbnail:
@@ -359,6 +359,7 @@ LLaVA 단독으로도 당시 SOTA(91.68%)에 근접하는 성능을 보였음. �
 Image Context가 존재하는 문제 중에서도 실제로 이미지 없이 해결할 수 있는 문제가 있으므로, Text-only GPT-4가 LLaVA의 오답을 수정할 수 있었음.
 
 ### Ablation Study (Table 8)
+
 | Design Choice | Accuracy (%) | Difference |
 | --- | ---: | ---: |
 | Best variant | 90.92 | - |
