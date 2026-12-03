@@ -1,7 +1,7 @@
 ---
 title: "[Paper] GPT-1: Improving Language Understanding by Generative Pre-Training"
 date: 2026-09-10 16:51:11 +0900
-last_modified_at: 2026-11-25 20:09:48 +0900
+last_modified_at: 2026-12-03 13:32:12 +0900
 categories:
   - "Paper"
 thumbnail:

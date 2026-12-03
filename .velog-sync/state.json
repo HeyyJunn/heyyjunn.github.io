@@ -29,7 +29,7 @@
       "categories": [
         "Paper"
       ],
-      "content_hash": "sha256:3c8455d8a915186d0e78d2bc137c0ad820e9498e63299b79e9a776cfba4da6e1",
+      "content_hash": "sha256:3f26238bd4bcf80cd4821d5d036f4008b8ec00f62f1720225980f154c777acfd",
       "images": {
         "https://velog.velcdn.com/images/ilwha/post/2b50608e-49c6-42b9-9aa4-d7d9f8a7065a/image.png": {
           "content_type": "image/png",
@@ -80,12 +80,12 @@
           "size": 877948
         }
       },
-      "metadata_hash": "sha256:c067609245f7ad8318c5bb4d48f7f0dd9ba84a564616dc638422f89a3d42fbd0",
+      "metadata_hash": "sha256:ba15a141dda8788203ede919ebdf9b3b37a03746a642230584f71066ea69787f",
       "post_path": "_posts/2026-09-10-Paper-GPT-1-Improving-Language-Understanding-by-Generative-Pre-Training.md",
       "published_at": "2026-09-10T07:51:11.581Z",
-      "rendered_sha256": "sha256:2b820d3c277c9ab144ba3e5b42c7c7e53e4c292febc78c1dbab569ae2aba614c",
+      "rendered_sha256": "sha256:3f46ce963f037618c03667353917a2c867aa0927bad63f4060df0d661b45a9a0",
       "source_slug": "Paper-GPT-1-Improving-Language-Understanding-by-Generative-Pre-Training",
-      "source_updated_at": "2026-11-25T11:09:48.389Z",
+      "source_updated_at": "2026-12-03T04:32:12.878Z",
       "source_url": "https://velog.io/@ilwha/Paper-GPT-1-Improving-Language-Understanding-by-Generative-Pre-Training",
       "thumbnail": {
         "content_type": "image/webp",
@@ -1281,7 +1281,7 @@
     "8916fba7-4c88-4768-aa6a-374feba00f14": {
       "body_source": "graphql",
       "categories": [],
-      "content_hash": "sha256:8976697ea909be619c2e3df13d62582c3a8524c003b43496397a1a8c09c07682",
+      "content_hash": "sha256:d79310a56c96ece36095ed0fa59396d371d88d36ed1ac103a350d59e48b9c593",
       "images": {
         "https://velog.velcdn.com/images/ilwha/post/35ceb40b-78b2-404e-9721-709e33f225a8/image.png": {
           "content_type": "image/png",
@@ -1332,12 +1332,12 @@
           "size": 49195
         }
       },
-      "metadata_hash": "sha256:2d02fa849eb8354e2ab367b9652479e94b9a0f6503828c1c5b6b3bc0a6071f0a",
+      "metadata_hash": "sha256:e218baa7bb093277d9823da91a7fd9db8b7fc4288aba0068fd26bec417823870",
       "post_path": "_posts/2025-07-03-Spring.md",
       "published_at": "2025-07-03T01:06:55.486Z",
-      "rendered_sha256": "sha256:f540acd80085360e0774d4c9fa7267e7c9337c2f1d1ae8cf6430313eecfc2eeb",
+      "rendered_sha256": "sha256:afe71d67c7a929fe2bed428db25e7489bd710dabafb4a3ef0620a2be4b155d31",
       "source_slug": "Spring",
-      "source_updated_at": "2026-11-28T07:12:45.250Z",
+      "source_updated_at": "2026-12-03T03:13:14.569Z",
       "source_url": "https://velog.io/@ilwha/Spring",
       "thumbnail": {
         "content_type": "image/jpeg",
