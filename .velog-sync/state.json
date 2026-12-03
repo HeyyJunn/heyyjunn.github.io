@@ -182,7 +182,7 @@
       "categories": [
         "Paper"
       ],
-      "content_hash": "sha256:45f6a720089e733122e3773ee5178ea44f3ca27f115c079480a57b1e212a14fb",
+      "content_hash": "sha256:eb56ec92ab991657fe313989fb8e271db33424ed734548bdb1ef549c22aa2624",
       "images": {
         "https://velog.velcdn.com/images/ilwha/post/067c79a6-5573-4a2c-ae2a-fc5ff2e4bad2/image.png": {
           "content_type": "image/png",
@@ -275,12 +275,12 @@
           "size": 75297
         }
       },
-      "metadata_hash": "sha256:b772e535c7a3781db74080638a622b3a8b17566c0939d3bb36c8d9d7c44a1802",
+      "metadata_hash": "sha256:a2ad3ea044f62d42a761fea264130cbe6a3f73aca90c593a0be83c12db9b4d22",
       "post_path": "_posts/2026-10-07-Paper-You-Only-Look-OnceUnified-Real-Time-Object-Detection.md",
       "published_at": "2026-10-06T17:10:22.630Z",
-      "rendered_sha256": "sha256:cda0f84441dd3d7ad275c6dea901afa9c029e5e6a07f4d7e1386dd47e2f25f40",
+      "rendered_sha256": "sha256:93afdcdb83cc92ae4c2fab61df22d8c0b0c03e3c207f86f737c015fa6d43c27f",
       "source_slug": "Paper-You-Only-Look-OnceUnified-Real-Time-Object-Detection",
-      "source_updated_at": "2026-11-28T01:24:58.857Z",
+      "source_updated_at": "2026-12-03T20:07:59.622Z",
       "source_url": "https://velog.io/@ilwha/Paper-You-Only-Look-OnceUnified-Real-Time-Object-Detection",
       "thumbnail": {
         "content_type": "image/webp",
@@ -909,6 +909,85 @@
       "source_updated_at": "2026-09-01T18:58:10.694Z",
       "source_url": "https://velog.io/@ilwha/Py-Notion-%ED%8C%8C%EC%9D%B4%EC%8D%AC%EC%9D%98-%EA%B8%B0%EB%B3%B8-%EC%9A%94%EC%86%8C%EB%93%A4",
       "title": "[파이썬] Notion📚 : 파이썬의 기본 요소들 01"
+    },
+    "62f3d364-1d2c-4999-be9e-64e16132b1a1": {
+      "body_source": "graphql",
+      "categories": [
+        "Paper"
+      ],
+      "content_hash": "sha256:47bd259c183bff3bf5fc363d9d09bbdc5abb1589cb16477a5642fcb803f020ff",
+      "images": {
+        "https://velog.velcdn.com/images/ilwha/post/065a5588-9dc8-4803-a4d7-3d9948050784/image.jpg": {
+          "content_type": "image/jpeg",
+          "path": "assets/img/velog/62f3d364-1d2c-4999-be9e-64e16132b1a1/8d20fb12a899d44d236332882732189c4ea6f42e0a78a3b949fc7626849b1f94.jpg",
+          "sha256": "sha256:4a6c699dbed2ec122e53b95bfa6fc1271603bf12f2636a329285f35dd867a28b",
+          "size": 186644
+        },
+        "https://velog.velcdn.com/images/ilwha/post/08a87a7e-8bfa-4a7c-bbee-490f17475188/image.jpg": {
+          "content_type": "image/jpeg",
+          "path": "assets/img/velog/62f3d364-1d2c-4999-be9e-64e16132b1a1/ed6abadcbd367f022beebbb96d8a2982d63f945069e542a1981aa23ee401eb38.jpg",
+          "sha256": "sha256:e2063b5ce4431a4a3fe3fd8bd23cfef892b5bb0dae5fbae49016c584b43645ef",
+          "size": 172475
+        },
+        "https://velog.velcdn.com/images/ilwha/post/4fabf95d-1234-415b-8cd9-5981a6518a12/image.jpg": {
+          "content_type": "image/jpeg",
+          "path": "assets/img/velog/62f3d364-1d2c-4999-be9e-64e16132b1a1/7e67a455bc105ceab350bd967757b3d1ee0354336c0650d9918caf7aea5bd20d.jpg",
+          "sha256": "sha256:3a1af056c5730a5cc1ee792f75762fc1fb0daea5b594034f91aef190274b6e17",
+          "size": 192058
+        },
+        "https://velog.velcdn.com/images/ilwha/post/544600f4-f2a2-4bb3-92e8-60eb87055f1a/image.jpg": {
+          "content_type": "image/jpeg",
+          "path": "assets/img/velog/62f3d364-1d2c-4999-be9e-64e16132b1a1/967534d3e67d502eab49b68fa5c101c97fae16b0dbfc333d7a8208374e4fb69a.jpg",
+          "sha256": "sha256:d5dfe842394e5d81d4b4ff2560bf9ae7f567cc0fd2c773942d053eaef414c55d",
+          "size": 221187
+        },
+        "https://velog.velcdn.com/images/ilwha/post/976f478d-1824-4374-ad95-372374817e1b/image.jpg": {
+          "content_type": "image/jpeg",
+          "path": "assets/img/velog/62f3d364-1d2c-4999-be9e-64e16132b1a1/4d4ffdf5d41b40ad771f96cffa6a5019561d710f39714a4d793aadac0a49e47c.jpg",
+          "sha256": "sha256:eb7823e1e879c78d6df21d628d4a054ed2bfbcbdb21a35f097dd2a97f145735f",
+          "size": 215852
+        },
+        "https://velog.velcdn.com/images/ilwha/post/a1af6a0e-2377-4723-841d-798f2d64f5cf/image.jpg": {
+          "content_type": "image/jpeg",
+          "path": "assets/img/velog/62f3d364-1d2c-4999-be9e-64e16132b1a1/2155e7aa65d32c08737b49a43434159998713296570b7e506cd0f91153521c9c.jpg",
+          "sha256": "sha256:f5e662c6a6fc65756df27e04485ca427e41884f2ffc76d0a81af82af3f6958c5",
+          "size": 160696
+        },
+        "https://velog.velcdn.com/images/ilwha/post/b1b4b048-c8fb-4c28-808f-0fe2a92ddafe/image.png": {
+          "content_type": "image/png",
+          "path": "assets/img/velog/62f3d364-1d2c-4999-be9e-64e16132b1a1/e4c5ad97bc3a13d8f1a16be8c7af1f4c9ddf064ceb05823c9567db2c06ba2144.png",
+          "sha256": "sha256:38450b161f764c2e2e8bc99118e2d3fc1a3aa4a507c309210c6ab597766802a9",
+          "size": 130477
+        },
+        "https://velog.velcdn.com/images/ilwha/post/c11cc45a-69d1-4728-b792-2d9260000ef3/image.jpg": {
+          "content_type": "image/jpeg",
+          "path": "assets/img/velog/62f3d364-1d2c-4999-be9e-64e16132b1a1/765e755d920ae6a16b25ec788edc33d113ea1a672db3afd2c2ceeac0ff6690d6.jpg",
+          "sha256": "sha256:1ba2cd361cfc72826903745fde7196495fb5842536cdf52bf41467b9adf77465",
+          "size": 172529
+        },
+        "https://velog.velcdn.com/images/ilwha/post/d1bada2b-ae41-4c1e-afbe-4a9f99cdf4e7/image.jpg": {
+          "content_type": "image/jpeg",
+          "path": "assets/img/velog/62f3d364-1d2c-4999-be9e-64e16132b1a1/ec83606d58c1205897d5a3418cb19936211c5d24421b7ba889c2741a982bdc38.jpg",
+          "sha256": "sha256:0b5fa67e25fdef42250afdf40bff25c73dc1372e77dbcaabddb8ac57a220b28a",
+          "size": 233750
+        }
+      },
+      "metadata_hash": "sha256:4aac33d00375b7b0877cf8feda67d760771e7a2a66fe03cdd9a46604d6997c67",
+      "post_path": "_posts/2026-12-04-Paper-LLaVA-Visual-Instruction-Tuning.md",
+      "published_at": "2026-12-03T20:22:50.680Z",
+      "rendered_sha256": "sha256:6be20f476ae056591ac35b71c658a3a23792cd5854fb0bcdaa8df269a1a47a69",
+      "source_slug": "Paper-LLaVA-Visual-Instruction-Tuning",
+      "source_updated_at": "2026-12-03T20:22:50.991Z",
+      "source_url": "https://velog.io/@ilwha/Paper-LLaVA-Visual-Instruction-Tuning",
+      "thumbnail": {
+        "content_type": "image/webp",
+        "kind": "velog",
+        "path": "assets/img/velog/62f3d364-1d2c-4999-be9e-64e16132b1a1/1c789033a3d29be04d559171accaf10d5593c965c3ca7c29a2ca9bfdd90d48fe.webp",
+        "sha256": "sha256:cc4de035dfbccc3b0d99d6ff315a3d440deda04e0d344ecaa8f7d766799228b8",
+        "size": 312174,
+        "source_url": "https://velog.velcdn.com/images/ilwha/post/99e26c8f-4b6b-44d7-aa6b-706bb479914c/image.webp"
+      },
+      "title": "[Paper] LLaVA: Visual Instruction Tuning"
     },
     "6545ba41-c62a-4dd0-bd0a-acd12767e755": {
       "body_source": "graphql",
