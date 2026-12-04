@@ -182,7 +182,7 @@
       "categories": [
         "Paper"
       ],
-      "content_hash": "sha256:eb56ec92ab991657fe313989fb8e271db33424ed734548bdb1ef549c22aa2624",
+      "content_hash": "sha256:c7534a23a8db4ec13bb5d9e1f0eb056384b8a59728b7aece87828c728901ac54",
       "images": {
         "https://velog.velcdn.com/images/ilwha/post/067c79a6-5573-4a2c-ae2a-fc5ff2e4bad2/image.png": {
           "content_type": "image/png",
@@ -275,12 +275,12 @@
           "size": 75297
         }
       },
-      "metadata_hash": "sha256:a2ad3ea044f62d42a761fea264130cbe6a3f73aca90c593a0be83c12db9b4d22",
+      "metadata_hash": "sha256:322ecc5de8a204d8f5f3659dc106d005cf168f45fd5660724d24985971d8b2a6",
       "post_path": "_posts/2026-10-07-Paper-You-Only-Look-OnceUnified-Real-Time-Object-Detection.md",
       "published_at": "2026-10-06T17:10:22.630Z",
-      "rendered_sha256": "sha256:93afdcdb83cc92ae4c2fab61df22d8c0b0c03e3c207f86f737c015fa6d43c27f",
+      "rendered_sha256": "sha256:bec9e2643b6dce5a4828c917cf30babe363572746d57556b279d00df07416a68",
       "source_slug": "Paper-You-Only-Look-OnceUnified-Real-Time-Object-Detection",
-      "source_updated_at": "2026-12-03T20:07:59.622Z",
+      "source_updated_at": "2026-12-03T22:44:46.461Z",
       "source_url": "https://velog.io/@ilwha/Paper-You-Only-Look-OnceUnified-Real-Time-Object-Detection",
       "thumbnail": {
         "content_type": "image/webp",
@@ -574,7 +574,7 @@
       "categories": [
         "Paper"
       ],
-      "content_hash": "sha256:1dd976648377692c4c0bea25abbc529a907442371c0fe49296ddf2864699363c",
+      "content_hash": "sha256:f27fa8fcc9ba1849a334d7285b7f0f5cb99ce510e81cd3bd5b177eeedbe58ef4",
       "images": {
         "https://velog.velcdn.com/images/ilwha/post/11071c5f-9431-429f-9ded-52f2658ef328/image.png": {
           "content_type": "image/png",
@@ -763,12 +763,12 @@
           "size": 21422
         }
       },
-      "metadata_hash": "sha256:14d19525f0b078a6e053e18b45f918a46425f37103e442c12d97286fabf44a61",
+      "metadata_hash": "sha256:39d985b120a4dc20809d917a676bfc12f0aa25791e0b87f18e105235cfb99dc8",
       "post_path": "_posts/2026-11-05-Paper-DDPM-Denoising-Diffusion-Probabilistic-Models.md",
       "published_at": "2026-11-05T02:10:17.805Z",
-      "rendered_sha256": "sha256:017db1a25215f0534c47ed816892d90307cc825637ff63b5ca1c668834fc1525",
+      "rendered_sha256": "sha256:5b668e8c1e3f1d3a9eef4d03d1bfd40da0773c08e5e66b2bd810e7908e0f51ea",
       "source_slug": "Paper-DDPM-Denoising-Diffusion-Probabilistic-Models",
-      "source_updated_at": "2026-11-23T21:01:13.647Z",
+      "source_updated_at": "2026-12-03T22:40:44.072Z",
       "source_url": "https://velog.io/@ilwha/Paper-DDPM-Denoising-Diffusion-Probabilistic-Models",
       "thumbnail": {
         "content_type": "image/webp",
@@ -915,7 +915,7 @@
       "categories": [
         "Paper"
       ],
-      "content_hash": "sha256:0ff22876aef138a1ae629e23db9baf2e0f80ced1986eaa95bb06344fae7260e5",
+      "content_hash": "sha256:17369a8c41abdf53676940b1e5bcb226320b666e24ccbdea1a0f28f285ccff73",
       "images": {
         "https://velog.velcdn.com/images/ilwha/post/065a5588-9dc8-4803-a4d7-3d9948050784/image.jpg": {
           "content_type": "image/jpeg",
@@ -972,12 +972,12 @@
           "size": 233750
         }
       },
-      "metadata_hash": "sha256:8664b2e8791e362c5b630d003bf1571d8f4ff43a2b1e2962c069da22ef6c051c",
+      "metadata_hash": "sha256:527aa2f523ed12be7a2c86229d59f98b20d145c899ef873bdf78f7fb8a14793a",
       "post_path": "_posts/2026-12-04-Paper-LLaVA-Visual-Instruction-Tuning.md",
       "published_at": "2026-12-03T20:22:50.680Z",
-      "rendered_sha256": "sha256:432f3667a2ff9b4af62565168fc37a4a4ffa04a8c69ce51e476d0b56ea1fb467",
+      "rendered_sha256": "sha256:3fb3819576178ae26fa57d54d5d88afd759a2884e4a8e9d059387c249ebb3b7c",
       "source_slug": "Paper-LLaVA-Visual-Instruction-Tuning",
-      "source_updated_at": "2026-12-03T20:29:52.905Z",
+      "source_updated_at": "2026-12-04T00:27:58.350Z",
       "source_url": "https://velog.io/@ilwha/Paper-LLaVA-Visual-Instruction-Tuning",
       "thumbnail": {
         "content_type": "image/webp",
@@ -1101,7 +1101,7 @@
       "categories": [
         "Deep Learning"
       ],
-      "content_hash": "sha256:77988b98b622df69ceb14aaa886e466f3fb55ef9ef591e774990cf1716028c15",
+      "content_hash": "sha256:2f205090ff1f4f1c48420a23afc86fd8f7726d7c3a48d081b2a8f53cdc41bf76",
       "images": {
         "https://velog.velcdn.com/images/ilwha/post/bebd3807-6f29-463f-8568-b2cbb16191a7/image.png": {
           "content_type": "image/png",
@@ -1110,12 +1110,12 @@
           "size": 1634651
         }
       },
-      "metadata_hash": "sha256:988485e9f512b8d5d854c64bea2ff875b02d22249d12a7acd4852b01d589fc17",
+      "metadata_hash": "sha256:c22e74ad7fbd6cfd45f4d9509ac99c86cda2a7454f372ba8987db07a421766fb",
       "post_path": "_posts/2026-10-29-DL-작은-MLP의-초기화에-따른-학습-결과-비교.md",
       "published_at": "2026-10-29T04:08:47.967Z",
-      "rendered_sha256": "sha256:64b81db5f40ab3ecbc824c3b6d8a83c599b0d60fa503b74f2c757b041f839e2d",
+      "rendered_sha256": "sha256:bed18908ae7e5bcaae2eea9d5366776c1abbe771fbedfdccbd39fd4dc6ea6ccf",
       "source_slug": "DL-작은-MLP의-초기화에-따른-학습-결과-비교",
-      "source_updated_at": "2026-11-21T11:19:23.762Z",
+      "source_updated_at": "2026-12-03T23:18:04.116Z",
       "source_url": "https://velog.io/@ilwha/DL-%EC%9E%91%EC%9D%80-MLP%EC%9D%98-%EC%B4%88%EA%B8%B0%ED%99%94%EC%97%90-%EB%94%B0%EB%A5%B8-%ED%95%99%EC%8A%B5-%EA%B2%B0%EA%B3%BC-%EB%B9%84%EA%B5%90",
       "thumbnail": null,
       "title": "[DL] Comparison of Training Results Across Different Initializations in a Small MLP"
@@ -1706,7 +1706,7 @@
       "categories": [
         "Lab"
       ],
-      "content_hash": "sha256:0e87e1ae84ab2ad62910c07a87f8d04238f288b2e96745ef4869d158604486b1",
+      "content_hash": "sha256:f11ec58734bac9c06e6180087527c87a99babc28bb242b9f3966055f9d672a12",
       "images": {
         "https://velog.velcdn.com/images/ilwha/post/b66ab259-b143-42e2-92ad-5d002acda054/image.png": {
           "content_type": "image/png",
@@ -1715,12 +1715,12 @@
           "size": 252522
         }
       },
-      "metadata_hash": "sha256:7ed2f9323518764de732fe3081516a1ee884f25966c411390799837cfd011c98",
+      "metadata_hash": "sha256:e0db28cbada7ad4319359a112b5371b98b06121c4e957aa4c64b08c010d2f5e3",
       "post_path": "_posts/2026-10-14-LAB-1014-Lab-Meeting.md",
       "published_at": "2026-10-14T05:04:26.676Z",
-      "rendered_sha256": "sha256:84a59b5f5f993507cedeef7bb661c4f3f8ce6f03da0ccc4c08f1fb47a78787e1",
+      "rendered_sha256": "sha256:8a65f892bd8b663a586e546dc3c2b2676c8bd0a5b346909481a869ca85c6463d",
       "source_slug": "LAB-1014-Lab-Meeting",
-      "source_updated_at": "2026-11-21T11:19:24.848Z",
+      "source_updated_at": "2026-12-03T23:18:56.778Z",
       "source_url": "https://velog.io/@ilwha/LAB-1014-Lab-Meeting",
       "thumbnail": {
         "content_type": "image/png",
