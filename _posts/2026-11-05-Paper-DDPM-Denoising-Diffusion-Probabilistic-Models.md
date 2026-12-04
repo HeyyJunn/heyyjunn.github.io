@@ -1,7 +1,7 @@
 ---
 title: "[Paper] DDPM: Denoising Diffusion Probabilistic Models"
 date: 2026-11-05 11:10:17 +0900
-last_modified_at: 2026-12-04 07:40:44 +0900
+last_modified_at: 2026-12-05 04:05:35 +0900
 categories:
   - "Paper"
 thumbnail:
