@@ -102,7 +102,7 @@
       "categories": [
         "C++"
       ],
-      "content_hash": "sha256:3cbc3957a49ab664a6ad8a4e9359443e20b72dde8d3fb56acf822ec4e260fde5",
+      "content_hash": "sha256:571df9d1132953619002b4b16e273c36b544a2950c9242e511412e77c94bc2bb",
       "images": {
         "https://velog.velcdn.com/images/ilwha/post/c0cbdf1d-71c9-40a9-8e66-257a7dbf82a9/image.png": {
           "content_type": "image/png",
@@ -111,12 +111,12 @@
           "size": 316261
         }
       },
-      "metadata_hash": "sha256:5a8fd8ebc7b6172fdb1e9e378122bf46cec5796e4546e4df34978d17674a8d92",
+      "metadata_hash": "sha256:bc128e4a14ce7971b8d43b5d37343196f15f678b90da80d516b4a1303e21f2cc",
       "post_path": "_posts/2024-11-02-C-객체지향프로그래밍1-C-language-review-Chapter-3-7.md",
       "published_at": "2024-11-02T07:30:32.999Z",
-      "rendered_sha256": "sha256:8152b243262ceb2d8ee04af760007fecd5669b001b256955d5f3aa240b63efb1",
+      "rendered_sha256": "sha256:05540a6b0adc5b2978794455f731299b31ef8320bda11647cf09a8e60cd73d05",
       "source_slug": "C-객체지향프로그래밍1-C-language-review-Chapter-3-7",
-      "source_updated_at": "2026-11-26T13:17:35.896Z",
+      "source_updated_at": "2026-12-04T07:55:12.613Z",
       "source_url": "https://velog.io/@ilwha/C-%EA%B0%9D%EC%B2%B4%EC%A7%80%ED%96%A5%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D1-C-language-review-Chapter-3-7",
       "thumbnail": {
         "content_type": "image/png",
@@ -182,7 +182,7 @@
       "categories": [
         "Paper"
       ],
-      "content_hash": "sha256:c7534a23a8db4ec13bb5d9e1f0eb056384b8a59728b7aece87828c728901ac54",
+      "content_hash": "sha256:58606345ff5816e2c55fb62c48f3bcb7b0cb43c17a0771209df0b0f5a2b22789",
       "images": {
         "https://velog.velcdn.com/images/ilwha/post/067c79a6-5573-4a2c-ae2a-fc5ff2e4bad2/image.png": {
           "content_type": "image/png",
@@ -275,12 +275,12 @@
           "size": 75297
         }
       },
-      "metadata_hash": "sha256:322ecc5de8a204d8f5f3659dc106d005cf168f45fd5660724d24985971d8b2a6",
+      "metadata_hash": "sha256:3bfb23aeeb478a0c5b78c21e6240755f5b8fe5449ec928a6ffb3c791b5fb1c73",
       "post_path": "_posts/2026-10-07-Paper-You-Only-Look-OnceUnified-Real-Time-Object-Detection.md",
       "published_at": "2026-10-06T17:10:22.630Z",
-      "rendered_sha256": "sha256:bec9e2643b6dce5a4828c917cf30babe363572746d57556b279d00df07416a68",
+      "rendered_sha256": "sha256:cdc6b4236846d75808ae31dbcce1f088a816c94ac45b5c554f97480e403b9e45",
       "source_slug": "Paper-You-Only-Look-OnceUnified-Real-Time-Object-Detection",
-      "source_updated_at": "2026-12-03T22:44:46.461Z",
+      "source_updated_at": "2026-12-04T07:12:36.500Z",
       "source_url": "https://velog.io/@ilwha/Paper-You-Only-Look-OnceUnified-Real-Time-Object-Detection",
       "thumbnail": {
         "content_type": "image/webp",
@@ -915,7 +915,7 @@
       "categories": [
         "Paper"
       ],
-      "content_hash": "sha256:17369a8c41abdf53676940b1e5bcb226320b666e24ccbdea1a0f28f285ccff73",
+      "content_hash": "sha256:0e7067a5aca1a2b3a159c370695c18c91e07d3aa7e2d86c2b477492100ad553b",
       "images": {
         "https://velog.velcdn.com/images/ilwha/post/065a5588-9dc8-4803-a4d7-3d9948050784/image.jpg": {
           "content_type": "image/jpeg",
@@ -972,12 +972,12 @@
           "size": 233750
         }
       },
-      "metadata_hash": "sha256:527aa2f523ed12be7a2c86229d59f98b20d145c899ef873bdf78f7fb8a14793a",
+      "metadata_hash": "sha256:a053ea41f35a68ee2aa6707661f2bb776310a5259d9964019a1e5ee7d8d47c2c",
       "post_path": "_posts/2026-12-04-Paper-LLaVA-Visual-Instruction-Tuning.md",
       "published_at": "2026-12-03T20:22:50.680Z",
-      "rendered_sha256": "sha256:3fb3819576178ae26fa57d54d5d88afd759a2884e4a8e9d059387c249ebb3b7c",
+      "rendered_sha256": "sha256:f2293d1f23b7cad2eea40f8f655ad91e32daa250ca0a7b344955d8defa4e81ef",
       "source_slug": "Paper-LLaVA-Visual-Instruction-Tuning",
-      "source_updated_at": "2026-12-04T00:27:58.350Z",
+      "source_updated_at": "2026-12-04T13:58:14.779Z",
       "source_url": "https://velog.io/@ilwha/Paper-LLaVA-Visual-Instruction-Tuning",
       "thumbnail": {
         "content_type": "image/webp",
@@ -2283,14 +2283,14 @@
       "categories": [
         "Java"
       ],
-      "content_hash": "sha256:44923c8b8ce3d386e69a91069c7bc9c04366c78045af1a3c61367e6a6e9e9295",
+      "content_hash": "sha256:6dc48c4a4d52ba1dd59b181bd928464dfe4949a099b427718c23848e12b3df78",
       "images": {},
-      "metadata_hash": "sha256:bbac82d7f7e1d8943a7b73364f15049df19716f9cec076c42c01f3190b39d5c0",
+      "metadata_hash": "sha256:fa9b0798dd0477c0cb289530d5849bb9f5ac819812662ba3e658ae186cd6caec",
       "post_path": "_posts/2025-03-18-Java-Object-Class-Immutable-Object.md",
       "published_at": "2025-03-18T09:56:00.530Z",
-      "rendered_sha256": "sha256:052deb4ad1eccd67249e9a352e80348f191d3dd5a864c95518ece45302dff652",
+      "rendered_sha256": "sha256:5da3d7769e71dfd5af4cc4a66f36d8a0338845f1957caa2c566c58181d4baa7c",
       "source_slug": "Java-Object-Class-Immutable-Object",
-      "source_updated_at": "2026-11-28T22:43:04.167Z",
+      "source_updated_at": "2026-12-04T10:08:30.797Z",
       "source_url": "https://velog.io/@ilwha/Java-Object-Class-Immutable-Object",
       "thumbnail": {
         "content_type": "image/jpeg",
