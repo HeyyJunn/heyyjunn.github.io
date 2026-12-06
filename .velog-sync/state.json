@@ -182,7 +182,7 @@
       "categories": [
         "Paper"
       ],
-      "content_hash": "sha256:58606345ff5816e2c55fb62c48f3bcb7b0cb43c17a0771209df0b0f5a2b22789",
+      "content_hash": "sha256:b308ec5bdd7c5e3b4b5d1086dd1fe4e72447a6693eac6c4f1a5212c663831964",
       "images": {
         "https://velog.velcdn.com/images/ilwha/post/067c79a6-5573-4a2c-ae2a-fc5ff2e4bad2/image.png": {
           "content_type": "image/png",
@@ -275,12 +275,12 @@
           "size": 75297
         }
       },
-      "metadata_hash": "sha256:3bfb23aeeb478a0c5b78c21e6240755f5b8fe5449ec928a6ffb3c791b5fb1c73",
+      "metadata_hash": "sha256:409f8548c85b508f66733e3ae4f5b0834b9506ee4448209d1f23fec9e53727b6",
       "post_path": "_posts/2026-10-07-Paper-You-Only-Look-OnceUnified-Real-Time-Object-Detection.md",
       "published_at": "2026-10-06T17:10:22.630Z",
-      "rendered_sha256": "sha256:cdc6b4236846d75808ae31dbcce1f088a816c94ac45b5c554f97480e403b9e45",
+      "rendered_sha256": "sha256:a49fd6760c5bdb4a4dd68764e5b00a3f1148f942dbc8aa4d1ef22634af45271b",
       "source_slug": "Paper-You-Only-Look-OnceUnified-Real-Time-Object-Detection",
-      "source_updated_at": "2026-12-04T07:12:36.500Z",
+      "source_updated_at": "2026-12-06T07:53:41.766Z",
       "source_url": "https://velog.io/@ilwha/Paper-You-Only-Look-OnceUnified-Real-Time-Object-Detection",
       "thumbnail": {
         "content_type": "image/webp",
@@ -994,7 +994,7 @@
       "categories": [
         "Paper"
       ],
-      "content_hash": "sha256:d51f742d8044526f868a2f2fd4c0860665fb9ed912f57b02bef39a7117a401d2",
+      "content_hash": "sha256:476d5942627494c20423cc5ab441f1752f7cf8d035b29dfad799dbc2e6175cae",
       "images": {
         "https://velog.velcdn.com/images/ilwha/post/1bb8befa-61e7-4b2f-a3ce-e9828d9e3114/image.png": {
           "content_type": "image/png",
@@ -1063,12 +1063,12 @@
           "size": 99995
         }
       },
-      "metadata_hash": "sha256:96dd025d4892dbdf8ed59eeaca76375de01132d265a349c54f6760ad1e90da75",
+      "metadata_hash": "sha256:eeb5195ec1ac1ca6f9b3932feb19486aed6526d4fef676dc336e647e0f1f4b74",
       "post_path": "_posts/2026-09-14-CV-AlexNet-ImageNet-Classification-with-Deep-CNN.md",
       "published_at": "2026-09-13T18:27:08.793Z",
-      "rendered_sha256": "sha256:de815e572e36a40bb8de47a73c025184cf8d8770b8403fcd97ee7e7c32e174eb",
+      "rendered_sha256": "sha256:7e5e95c32235ad61ecfea71831cfe8c3a5abc4d3f2ffb4abc9d7608748c5ebde",
       "source_slug": "Paper-AlexNet-ImageNet-Classification-with-Deep-CNN",
-      "source_updated_at": "2026-11-29T06:38:59.962Z",
+      "source_updated_at": "2026-12-06T08:11:46.337Z",
       "source_url": "https://velog.io/@ilwha/Paper-AlexNet-ImageNet-Classification-with-Deep-CNN",
       "thumbnail": {
         "content_type": "image/webp",
