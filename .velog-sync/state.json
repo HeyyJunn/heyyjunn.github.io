@@ -915,7 +915,7 @@
       "categories": [
         "Paper"
       ],
-      "content_hash": "sha256:99ecb67d246ad4e97aadb414ef184177509894471cd6dc8c8e81065686cfe861",
+      "content_hash": "sha256:7af73b0e939ce7a18be71f3beb3c6f267270fa0c560f46d3b44aa758be384d3b",
       "images": {
         "https://velog.velcdn.com/images/ilwha/post/065a5588-9dc8-4803-a4d7-3d9948050784/image.jpg": {
           "content_type": "image/jpeg",
@@ -972,12 +972,12 @@
           "size": 233750
         }
       },
-      "metadata_hash": "sha256:387f7fed38af5b8b06830b77a0b21399e25c09272e5762fc2e14e638a25813fb",
+      "metadata_hash": "sha256:c40bfcaad1c3c26ce15ee3a615fe8ae95a03a38e11afd9feba12ad25588290e5",
       "post_path": "_posts/2026-12-04-Paper-LLaVA-Visual-Instruction-Tuning.md",
       "published_at": "2026-12-03T20:22:50.680Z",
-      "rendered_sha256": "sha256:16436d5e899ae3081c9384cd6741777da4380be069ae625d3e78c383252b3861",
+      "rendered_sha256": "sha256:b3d92d0d16f7f835fa20307a6a58ff51d2fc4db92cb3a7d97ccfba74b854ecf1",
       "source_slug": "Paper-LLaVA-Visual-Instruction-Tuning",
-      "source_updated_at": "2026-12-06T02:42:55.831Z",
+      "source_updated_at": "2026-12-07T05:18:46.611Z",
       "source_url": "https://velog.io/@ilwha/Paper-LLaVA-Visual-Instruction-Tuning",
       "thumbnail": {
         "content_type": "image/webp",
@@ -994,7 +994,7 @@
       "categories": [
         "Paper"
       ],
-      "content_hash": "sha256:476d5942627494c20423cc5ab441f1752f7cf8d035b29dfad799dbc2e6175cae",
+      "content_hash": "sha256:91d86c1b913d2726f9e12afb803b8d037483da7f4434fb0a9825f26c0a321b59",
       "images": {
         "https://velog.velcdn.com/images/ilwha/post/1bb8befa-61e7-4b2f-a3ce-e9828d9e3114/image.png": {
           "content_type": "image/png",
@@ -1063,12 +1063,12 @@
           "size": 99995
         }
       },
-      "metadata_hash": "sha256:eeb5195ec1ac1ca6f9b3932feb19486aed6526d4fef676dc336e647e0f1f4b74",
+      "metadata_hash": "sha256:27de058ac35627ad4784d150c44767f2b4b6c9c2311e0f22b20549a2a2d35224",
       "post_path": "_posts/2026-09-14-CV-AlexNet-ImageNet-Classification-with-Deep-CNN.md",
       "published_at": "2026-09-13T18:27:08.793Z",
-      "rendered_sha256": "sha256:7e5e95c32235ad61ecfea71831cfe8c3a5abc4d3f2ffb4abc9d7608748c5ebde",
+      "rendered_sha256": "sha256:f54598d440d8bf68957cc5f87e9ff491ab2b98d75f343831848f59fc86ef8c6d",
       "source_slug": "Paper-AlexNet-ImageNet-Classification-with-Deep-CNN",
-      "source_updated_at": "2026-12-06T08:11:46.337Z",
+      "source_updated_at": "2026-12-07T05:56:56.677Z",
       "source_url": "https://velog.io/@ilwha/Paper-AlexNet-ImageNet-Classification-with-Deep-CNN",
       "thumbnail": {
         "content_type": "image/webp",
