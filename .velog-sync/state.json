@@ -5,14 +5,14 @@
       "categories": [
         "React.JS"
       ],
-      "content_hash": "sha256:cc9da0d517529c416ad5230f450a7c9b85244d2e83fe502d5d28e22e42243b6b",
+      "content_hash": "sha256:d8732e61d634e0b553af947369bfa25043eeefb864c5806d7c508f0ed988478d",
       "images": {},
-      "metadata_hash": "sha256:260d83528a500917297e5bc5174d688e13c80e77df8639c66f692de5986b34cf",
+      "metadata_hash": "sha256:9deed236cfaefb4890dde8f15fc5701c012d9ea10079ad9ade17e08d181311af",
       "post_path": "_posts/2025-02-02-React.JS-useReducer-useMemo-useCallback.md",
       "published_at": "2025-02-02T12:29:20.693Z",
-      "rendered_sha256": "sha256:eb34e00f67cfb2e1b884beefc1410f546a637b86b7484ea2b0461b9a11fc24e2",
+      "rendered_sha256": "sha256:6c3c403d6b83bd6aeee25944d6a9730c558c3da33940271b0a6aa551535b2744",
       "source_slug": "React.JS-useReducer-useMemo-useCallback",
-      "source_updated_at": "2026-11-18T19:29:51.455Z",
+      "source_updated_at": "2026-12-07T15:22:15.628Z",
       "source_url": "https://velog.io/@ilwha/React.JS-useReducer-useMemo-useCallback",
       "thumbnail": {
         "content_type": "image/jpeg",
@@ -1239,7 +1239,7 @@
       "categories": [
         "Java"
       ],
-      "content_hash": "sha256:4d0bfb101277470b2e1d7b0a77d99e1310e215203f4da681a3b2fc405a3bd14a",
+      "content_hash": "sha256:77166292036742f2bbeb538cb4448dc3cac8e2d5293522d7de1d7905c244af36",
       "images": {
         "https://velog.velcdn.com/images/ilwha/post/22388ac3-f104-4ad4-b5b4-6661e24ade58/image.jpeg": {
           "content_type": "image/jpeg",
@@ -1254,12 +1254,12 @@
           "size": 286096
         }
       },
-      "metadata_hash": "sha256:13fd861a85aab0f30cedaf6d09bf271250f0c4edaff7e58b2fec6b6d5fce15f8",
+      "metadata_hash": "sha256:f43f97fa617bf7bef9be0765f867eeb99a64f706c451333d80043796477bdb33",
       "post_path": "_posts/2025-03-08-Java-Dynamic-Method-Dispatch-V-Table-JVM.md",
       "published_at": "2025-03-08T13:36:16.054Z",
-      "rendered_sha256": "sha256:d1ebb4f0034cbe6de5a7160f18564b54aa3b08456b97a01c1696475e579ad7f7",
+      "rendered_sha256": "sha256:95e2e2f646302be9ef2fa05ef3a566e09883712adee07947c8782ef2bfd22373",
       "source_slug": "Java-Dynamic-Method-Dispatch-V-Table-JVM",
-      "source_updated_at": "2026-11-27T09:46:42.641Z",
+      "source_updated_at": "2026-12-07T15:59:15.107Z",
       "source_url": "https://velog.io/@ilwha/Java-Dynamic-Method-Dispatch-V-Table-JVM",
       "thumbnail": {
         "content_type": "image/webp",
@@ -2695,7 +2695,7 @@
       "categories": [
         "React.JS"
       ],
-      "content_hash": "sha256:2225d73c4faa73b36056e26ed295e203fb2bf3d64440fbc9515e16344b9ff859",
+      "content_hash": "sha256:9849c1178434b9183e97ce8393a42a413eb7c6c5f82cffdc753b6e27986cb54a",
       "images": {
         "https://velog.velcdn.com/images/ilwha/post/9be990da-cdc1-4943-b837-903977731f2a/image.png": {
           "content_type": "image/png",
@@ -2716,12 +2716,12 @@
           "size": 47936
         }
       },
-      "metadata_hash": "sha256:e61ab35630755da38e55a02c06eb1e99d54f2ac32cee074ba7e6859ffa7d8775",
+      "metadata_hash": "sha256:7467665f05d330222e1f55c2f5a35c737a246954e5d0c032c948bc2adf3128f5",
       "post_path": "_posts/2025-01-26-React.JS-Mini-Project-Todo-List.md",
       "published_at": "2025-01-25T17:59:28.475Z",
-      "rendered_sha256": "sha256:eeee4642636c91f3cc66b2e9268214696cf17c39f09268feea5dd86359ca335c",
+      "rendered_sha256": "sha256:956be40bb620723c5e2671c4bcb63388999a222b54ab90514b448961be05c347",
       "source_slug": "React.JS-Mini-Project-Todo-List",
-      "source_updated_at": "2026-12-04T17:33:26.546Z",
+      "source_updated_at": "2026-12-07T13:25:55.609Z",
       "source_url": "https://velog.io/@ilwha/React.JS-Mini-Project-Todo-List",
       "thumbnail": {
         "content_type": "image/jpeg",
