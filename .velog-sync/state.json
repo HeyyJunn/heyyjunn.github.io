@@ -574,7 +574,7 @@
       "categories": [
         "Paper"
       ],
-      "content_hash": "sha256:7c5982990132adfbd0bf4cfaed61ac9d5d29d90ce70609acc383abe99e8fe577",
+      "content_hash": "sha256:d2e8d03bbf5700469883249a11ca07f881d5de4abef9fa894bd08902b590e7e4",
       "images": {
         "https://velog.velcdn.com/images/ilwha/post/11071c5f-9431-429f-9ded-52f2658ef328/image.png": {
           "content_type": "image/png",
@@ -763,12 +763,12 @@
           "size": 21422
         }
       },
-      "metadata_hash": "sha256:599290ee68f5d690be6648326337d8bcb2785af9d7157a6cfdaa788b5d346836",
+      "metadata_hash": "sha256:5ec59d60465f373a2025aae786149a03e11320cb599c90985a90c64ef6ec506d",
       "post_path": "_posts/2026-11-05-Paper-DDPM-Denoising-Diffusion-Probabilistic-Models.md",
       "published_at": "2026-11-05T02:10:17.805Z",
-      "rendered_sha256": "sha256:ac6ae704ad5f790309d21b59ce89733a3308bab6ea525471181c4b0e0489de28",
+      "rendered_sha256": "sha256:de913d793a056da8fa491c0e8cc756aaf1f5d7bfdb520b37185492e0f66e7b0c",
       "source_slug": "Paper-DDPM-Denoising-Diffusion-Probabilistic-Models",
-      "source_updated_at": "2026-12-06T20:59:44.500Z",
+      "source_updated_at": "2026-12-08T12:25:43.836Z",
       "source_url": "https://velog.io/@ilwha/Paper-DDPM-Denoising-Diffusion-Probabilistic-Models",
       "thumbnail": {
         "content_type": "image/webp",
@@ -915,7 +915,7 @@
       "categories": [
         "Paper"
       ],
-      "content_hash": "sha256:7af73b0e939ce7a18be71f3beb3c6f267270fa0c560f46d3b44aa758be384d3b",
+      "content_hash": "sha256:2af9b265ad2e3c59585093c31bd97b86dd61ae5de62d16bc5a2314d269a7d030",
       "images": {
         "https://velog.velcdn.com/images/ilwha/post/065a5588-9dc8-4803-a4d7-3d9948050784/image.jpg": {
           "content_type": "image/jpeg",
@@ -972,12 +972,12 @@
           "size": 233750
         }
       },
-      "metadata_hash": "sha256:c40bfcaad1c3c26ce15ee3a615fe8ae95a03a38e11afd9feba12ad25588290e5",
+      "metadata_hash": "sha256:04a771688031db58c62038c7376a19a2c72467025346c5bf89e162c2f9a73029",
       "post_path": "_posts/2026-12-04-Paper-LLaVA-Visual-Instruction-Tuning.md",
       "published_at": "2026-12-03T20:22:50.680Z",
-      "rendered_sha256": "sha256:b3d92d0d16f7f835fa20307a6a58ff51d2fc4db92cb3a7d97ccfba74b854ecf1",
+      "rendered_sha256": "sha256:b39781e83ec7daa9092b284b9510aedca11762de12df3a99e61de27f2a647263",
       "source_slug": "Paper-LLaVA-Visual-Instruction-Tuning",
-      "source_updated_at": "2026-12-07T05:18:46.611Z",
+      "source_updated_at": "2026-12-08T19:24:43.179Z",
       "source_url": "https://velog.io/@ilwha/Paper-LLaVA-Visual-Instruction-Tuning",
       "thumbnail": {
         "content_type": "image/webp",
@@ -994,7 +994,7 @@
       "categories": [
         "Paper"
       ],
-      "content_hash": "sha256:91d86c1b913d2726f9e12afb803b8d037483da7f4434fb0a9825f26c0a321b59",
+      "content_hash": "sha256:7c4d4277824edb48f8b2bcce10101eda5e321433a5c02b0dedb76954006f313d",
       "images": {
         "https://velog.velcdn.com/images/ilwha/post/1bb8befa-61e7-4b2f-a3ce-e9828d9e3114/image.png": {
           "content_type": "image/png",
@@ -1063,12 +1063,12 @@
           "size": 99995
         }
       },
-      "metadata_hash": "sha256:27de058ac35627ad4784d150c44767f2b4b6c9c2311e0f22b20549a2a2d35224",
+      "metadata_hash": "sha256:4d27c39f509e10f98be65a99f49ce31810f07c677d248e65c7970c08f14290d4",
       "post_path": "_posts/2026-09-14-CV-AlexNet-ImageNet-Classification-with-Deep-CNN.md",
       "published_at": "2026-09-13T18:27:08.793Z",
-      "rendered_sha256": "sha256:f54598d440d8bf68957cc5f87e9ff491ab2b98d75f343831848f59fc86ef8c6d",
+      "rendered_sha256": "sha256:1f040b69799c06da8610f8b2da632343367378bebdd61386babef33f92d60302",
       "source_slug": "Paper-AlexNet-ImageNet-Classification-with-Deep-CNN",
-      "source_updated_at": "2026-12-07T05:56:56.677Z",
+      "source_updated_at": "2026-12-08T15:41:27.401Z",
       "source_url": "https://velog.io/@ilwha/Paper-AlexNet-ImageNet-Classification-with-Deep-CNN",
       "thumbnail": {
         "content_type": "image/webp",
@@ -1274,7 +1274,7 @@
     "7d4c85ee-4617-427a-8666-f6e98067001e": {
       "body_source": "graphql",
       "categories": [],
-      "content_hash": "sha256:efb43d31604f4106a606938f2cca1dfe28f0240fdc1de514b05712c834c30eb0",
+      "content_hash": "sha256:8d9ccbdcc6a77a2812ec30d0c0cddac0c78fc3130156b15777e8c58131de9bd8",
       "images": {
         "https://velog.velcdn.com/images/heyyjunn/post/03d253ab-bb60-4372-a1ed-3444f65f97c9/image.png": {
           "content_type": "image/png",
@@ -1289,12 +1289,12 @@
           "size": 73275
         }
       },
-      "metadata_hash": "sha256:35a6eceeff5647802a3d40a4b717de5875c27eac12b8bed8cb377405b23fa675",
+      "metadata_hash": "sha256:ade5ee83dc5d1dba08626ee3afff0fad87ebf63ef60337a28a092f0daa23b639",
       "post_path": "_posts/2026-09-09-대외활동-멋쟁이사자처럼백엔드-크로스오버-과제-API-설계-고민기록-Spring-Boot.md",
       "published_at": "2026-09-09T09:22:33.775Z",
-      "rendered_sha256": "sha256:8507750dd6ac4f87e0ce2afd604d5334ac1ca4a7bf0262f85e229806078df564",
+      "rendered_sha256": "sha256:f5c2e54ea6584253102291211fcba02b0555449a856a50e9e31bb1b04eb70fca",
       "source_slug": "대외활동-멋쟁이사자처럼백엔드-크로스오버-과제-API-설계-고민기록-Spring-Boot",
-      "source_updated_at": "2026-11-30T11:48:28.288Z",
+      "source_updated_at": "2026-12-08T15:41:41.392Z",
       "source_url": "https://velog.io/@ilwha/%EB%8C%80%EC%99%B8%ED%99%9C%EB%8F%99-%EB%A9%8B%EC%9F%81%EC%9D%B4%EC%82%AC%EC%9E%90%EC%B2%98%EB%9F%BC%EB%B0%B1%EC%97%94%EB%93%9C-%ED%81%AC%EB%A1%9C%EC%8A%A4%EC%98%A4%EB%B2%84-%EA%B3%BC%EC%A0%9C-API-%EC%84%A4%EA%B3%84-%EA%B3%A0%EB%AF%BC%EA%B8%B0%EB%A1%9D-Spring-Boot",
       "thumbnail": {
         "content_type": "image/png",
@@ -1706,7 +1706,7 @@
       "categories": [
         "Lab"
       ],
-      "content_hash": "sha256:f11ec58734bac9c06e6180087527c87a99babc28bb242b9f3966055f9d672a12",
+      "content_hash": "sha256:bc746e7b5fd5251149bca4a9ddcd483068a78fdd5bf53cf0cf03f87eb9285616",
       "images": {
         "https://velog.velcdn.com/images/ilwha/post/b66ab259-b143-42e2-92ad-5d002acda054/image.png": {
           "content_type": "image/png",
@@ -1715,12 +1715,12 @@
           "size": 252522
         }
       },
-      "metadata_hash": "sha256:e0db28cbada7ad4319359a112b5371b98b06121c4e957aa4c64b08c010d2f5e3",
+      "metadata_hash": "sha256:c7c27b53501371228aef9238555a389653e3a842510dc5ae6edd52a60b49aea6",
       "post_path": "_posts/2026-10-14-LAB-1014-Lab-Meeting.md",
       "published_at": "2026-10-14T05:04:26.676Z",
-      "rendered_sha256": "sha256:8a65f892bd8b663a586e546dc3c2b2676c8bd0a5b346909481a869ca85c6463d",
+      "rendered_sha256": "sha256:e451d695bb7cf9cc60aa7d54c1ebd55d0f1bc288f83fcc0b493a3358c67dc2f5",
       "source_slug": "LAB-1014-Lab-Meeting",
-      "source_updated_at": "2026-12-03T23:18:56.778Z",
+      "source_updated_at": "2026-12-08T15:41:44.345Z",
       "source_url": "https://velog.io/@ilwha/LAB-1014-Lab-Meeting",
       "thumbnail": {
         "content_type": "image/png",
@@ -2015,7 +2015,7 @@
       "categories": [
         "Multimodal"
       ],
-      "content_hash": "sha256:52cfd34175551126b5358c7d685ef7a9948528d4ec62582e540f7d227aa450bb",
+      "content_hash": "sha256:cff13f69d5ea4482529a2ab8bf10fb23cafcdf11f0005e27f7843f6faba31545",
       "images": {
         "https://velog.velcdn.com/images/ilwha/post/0f6e57cd-fdde-4d0d-9a0f-40dbaa8ef8c9/image.png": {
           "content_type": "image/png",
@@ -2132,12 +2132,12 @@
           "size": 528213
         }
       },
-      "metadata_hash": "sha256:3fa9ccfa8a83078b91788b4a096b3b82867b3462123b68cea08b9fd89894c724",
+      "metadata_hash": "sha256:025b5cb1db9a65b10051b8fc35653c75a76a2ee46297b5605d04e23e51d9c528",
       "post_path": "_posts/2026-09-17-Multimodal-Hugging-Face-Community-Computer-Vision-Course-Multimodal-Tasks-and-Models.md",
       "published_at": "2026-09-16T19:12:03.413Z",
-      "rendered_sha256": "sha256:39a2cd27358b929b24a4e040b70e5881bca3349e49a1d21f25377c428caaa8fb",
+      "rendered_sha256": "sha256:0cf2aef80f92717d8672a675a19bb6f9aef2d0af2dc55fa6c3c03181a91740e5",
       "source_slug": "Multimodal-Hugging-Face-Community-Computer-Vision-Course-Multimodal-Tasks-and-Models",
-      "source_updated_at": "2026-11-21T11:19:51.198Z",
+      "source_updated_at": "2026-12-08T15:41:42.594Z",
       "source_url": "https://velog.io/@ilwha/Multimodal-Hugging-Face-Community-Computer-Vision-Course-Multimodal-Tasks-and-Models",
       "thumbnail": {
         "content_type": "image/webp",
@@ -2283,14 +2283,14 @@
       "categories": [
         "Java"
       ],
-      "content_hash": "sha256:ed08d828fb7f1a6182bf4336120e881c62561ac8a58505eadf9bf7263ded129b",
+      "content_hash": "sha256:082af31b50b8eb69c4d8afaf32edd1eed17f05d8425ae01dbd3009b7438862f1",
       "images": {},
-      "metadata_hash": "sha256:028a9c59615c311bbfedcac20a89539d326cdd081203367a0b065a817d74f9d5",
+      "metadata_hash": "sha256:3b3b3f137115c9849c253edbdbb533f22869897a86dc1d3e37a170bc2d594304",
       "post_path": "_posts/2025-03-18-Java-Object-Class-Immutable-Object.md",
       "published_at": "2025-03-18T09:56:00.530Z",
-      "rendered_sha256": "sha256:b0acb86b3eef78d368e73cb4b1682a313b0094ea8fb83c02c7abfd49fe2c1106",
+      "rendered_sha256": "sha256:5118a1eb88eb0018dfb367c013c740331d00176823c58ba7856795b343e84e98",
       "source_slug": "Java-Object-Class-Immutable-Object",
-      "source_updated_at": "2026-12-05T01:57:04.186Z",
+      "source_updated_at": "2026-12-08T12:50:57.833Z",
       "source_url": "https://velog.io/@ilwha/Java-Object-Class-Immutable-Object",
       "thumbnail": {
         "content_type": "image/jpeg",
@@ -2478,7 +2478,7 @@
       "categories": [
         "Paper"
       ],
-      "content_hash": "sha256:2ff62e845ef3b7ea83797be30546ae0bc27ba4049d614a974f43baddd81bdbb5",
+      "content_hash": "sha256:4052a37390b0144a31ed279c3f718d2ecc55baa95f24763dd47c664466182908",
       "images": {
         "https://velog.velcdn.com/images/ilwha/post/06eea5ba-db0a-4e4c-ad15-092860c6fb5c/image.png": {
           "content_type": "image/png",
@@ -2553,12 +2553,12 @@
           "size": 338871
         }
       },
-      "metadata_hash": "sha256:16a2b262832abaa4cb4101864ebf40c3c91375ae9a51a0dada80f00c12eb45eb",
+      "metadata_hash": "sha256:a24a5ba6ce568fc9e86116d5e93103b6dc236e9120f805b8761fef73748769c0",
       "post_path": "_posts/2026-09-10-Paper-LoRA-Low-Rank-Adaptation-of-Large-Language-Models.md",
       "published_at": "2026-09-10T07:06:03.076Z",
-      "rendered_sha256": "sha256:5be5f0f8dc6474e33693430525dfbac85352fc3f979138f2bb19187b88091821",
+      "rendered_sha256": "sha256:919f49775b1bcb5e0dc402c01342a9427ef4c5493727a7549cbdf6f03b977a4e",
       "source_slug": "Paper-LoRA-Low-Rank-Adaptation-of-Large-Language-Models",
-      "source_updated_at": "2026-11-24T15:21:04.036Z",
+      "source_updated_at": "2026-12-08T15:41:27.485Z",
       "source_url": "https://velog.io/@ilwha/Paper-LoRA-Low-Rank-Adaptation-of-Large-Language-Models",
       "thumbnail": {
         "content_type": "image/webp",
@@ -2575,14 +2575,14 @@
       "categories": [
         "Java"
       ],
-      "content_hash": "sha256:139c22cc02c43e2174e84f6b56abc568c9009d5128b7d5fed59d3400a5c76ecd",
+      "content_hash": "sha256:fc8d1bce383e4ee2df9ac8c61a5d13049e4f1deef22494ec66a53190fe8581f1",
       "images": {},
-      "metadata_hash": "sha256:e0359bda6cd045bc2c9f1b372601383e3b87f76f77cba6073aa8fd28f1c04cb3",
+      "metadata_hash": "sha256:61a64515b76b1c22d9c75445387ed770bd4152c453eb13aafde8d9bc7584312b",
       "post_path": "_posts/2025-03-24-dvhiut7k.md",
       "published_at": "2025-03-23T15:29:31.798Z",
-      "rendered_sha256": "sha256:4c011fd17c6bc821e2d5dec40d7604c20f67f94801cc9f5f11f9971e00ae0c55",
+      "rendered_sha256": "sha256:20261659c2cec5f1b53ce79b51b611408b87de8c74ffd86e3e11c0a37f6bec6c",
       "source_slug": "dvhiut7k",
-      "source_updated_at": "2026-12-05T01:08:14.648Z",
+      "source_updated_at": "2026-12-08T15:41:41.540Z",
       "source_url": "https://velog.io/@ilwha/dvhiut7k",
       "thumbnail": {
         "content_type": "image/jpeg",
