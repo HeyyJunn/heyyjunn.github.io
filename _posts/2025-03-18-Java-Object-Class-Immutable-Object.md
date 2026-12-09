@@ -1,7 +1,7 @@
 ---
 title: "[Java] Object Class, Immutable Object"
 date: 2025-03-18 18:56:00 +0900
-last_modified_at: 2026-12-08 21:50:57 +0900
+last_modified_at: 2026-12-09 20:58:42 +0900
 categories:
   - "Java"
 thumbnail:

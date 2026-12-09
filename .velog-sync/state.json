@@ -915,7 +915,7 @@
       "categories": [
         "Paper"
       ],
-      "content_hash": "sha256:2af9b265ad2e3c59585093c31bd97b86dd61ae5de62d16bc5a2314d269a7d030",
+      "content_hash": "sha256:9ec47d46d9d557bc13914abc0e85db5b19cec396b9c3412f2aa19b0a158baaa9",
       "images": {
         "https://velog.velcdn.com/images/ilwha/post/065a5588-9dc8-4803-a4d7-3d9948050784/image.jpg": {
           "content_type": "image/jpeg",
@@ -972,12 +972,12 @@
           "size": 233750
         }
       },
-      "metadata_hash": "sha256:04a771688031db58c62038c7376a19a2c72467025346c5bf89e162c2f9a73029",
+      "metadata_hash": "sha256:ac21550cfbbf56044b2ffde43991f5d348954931410e691e21fc40c9d1c26800",
       "post_path": "_posts/2026-12-04-Paper-LLaVA-Visual-Instruction-Tuning.md",
       "published_at": "2026-12-03T20:22:50.680Z",
-      "rendered_sha256": "sha256:b39781e83ec7daa9092b284b9510aedca11762de12df3a99e61de27f2a647263",
+      "rendered_sha256": "sha256:e4f1c319ea2e7843cc84ad9be1c8ee95f4156991def5e6743d85e81f5b4d5be1",
       "source_slug": "Paper-LLaVA-Visual-Instruction-Tuning",
-      "source_updated_at": "2026-12-08T19:24:43.179Z",
+      "source_updated_at": "2026-12-09T10:28:45.246Z",
       "source_url": "https://velog.io/@ilwha/Paper-LLaVA-Visual-Instruction-Tuning",
       "thumbnail": {
         "content_type": "image/webp",
@@ -2283,14 +2283,14 @@
       "categories": [
         "Java"
       ],
-      "content_hash": "sha256:082af31b50b8eb69c4d8afaf32edd1eed17f05d8425ae01dbd3009b7438862f1",
+      "content_hash": "sha256:1b16db1f4ef2facf9bbfa120ecdcdefa25e1c0ca1c15d5904919ff78cd90dd9d",
       "images": {},
-      "metadata_hash": "sha256:3b3b3f137115c9849c253edbdbb533f22869897a86dc1d3e37a170bc2d594304",
+      "metadata_hash": "sha256:66f700cb469d0c2e02eee6d7550bd115c98cd0903f4093ab049af84dbdc031e9",
       "post_path": "_posts/2025-03-18-Java-Object-Class-Immutable-Object.md",
       "published_at": "2025-03-18T09:56:00.530Z",
-      "rendered_sha256": "sha256:5118a1eb88eb0018dfb367c013c740331d00176823c58ba7856795b343e84e98",
+      "rendered_sha256": "sha256:c52d5ae533180f97864a1a667fb16d705ae2bca90886ca41e39fe83579ea9353",
       "source_slug": "Java-Object-Class-Immutable-Object",
-      "source_updated_at": "2026-12-08T12:50:57.833Z",
+      "source_updated_at": "2026-12-09T11:58:42.600Z",
       "source_url": "https://velog.io/@ilwha/Java-Object-Class-Immutable-Object",
       "thumbnail": {
         "content_type": "image/jpeg",
