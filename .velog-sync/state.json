@@ -29,7 +29,7 @@
       "categories": [
         "Paper"
       ],
-      "content_hash": "sha256:3f26238bd4bcf80cd4821d5d036f4008b8ec00f62f1720225980f154c777acfd",
+      "content_hash": "sha256:9acee3cbc6b94cb7a9b1a29e2149f6b5f99da9f976628c57f7ddd3dbb47cc557",
       "images": {
         "https://velog.velcdn.com/images/ilwha/post/2b50608e-49c6-42b9-9aa4-d7d9f8a7065a/image.png": {
           "content_type": "image/png",
@@ -80,12 +80,12 @@
           "size": 877948
         }
       },
-      "metadata_hash": "sha256:ba15a141dda8788203ede919ebdf9b3b37a03746a642230584f71066ea69787f",
+      "metadata_hash": "sha256:c821333a5ececd921d07c1b8866669f5847e925c4748d1de99fe5a06b31c308e",
       "post_path": "_posts/2026-09-10-Paper-GPT-1-Improving-Language-Understanding-by-Generative-Pre-Training.md",
       "published_at": "2026-09-10T07:51:11.581Z",
-      "rendered_sha256": "sha256:3f46ce963f037618c03667353917a2c867aa0927bad63f4060df0d661b45a9a0",
+      "rendered_sha256": "sha256:08b6ef92ffb9bb73a29d1a5b7940e7e48f511ce49b089c946ca58c6dab091899",
       "source_slug": "Paper-GPT-1-Improving-Language-Understanding-by-Generative-Pre-Training",
-      "source_updated_at": "2026-12-03T04:32:12.878Z",
+      "source_updated_at": "2026-12-09T05:24:01.379Z",
       "source_url": "https://velog.io/@ilwha/Paper-GPT-1-Improving-Language-Understanding-by-Generative-Pre-Training",
       "thumbnail": {
         "content_type": "image/webp",
