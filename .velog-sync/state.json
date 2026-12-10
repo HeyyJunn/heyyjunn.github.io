@@ -29,7 +29,7 @@
       "categories": [
         "Paper"
       ],
-      "content_hash": "sha256:9acee3cbc6b94cb7a9b1a29e2149f6b5f99da9f976628c57f7ddd3dbb47cc557",
+      "content_hash": "sha256:446ab58f0cc42de2f6dc7f2de3a2962741717ed98325a85e1fb5c70e132aa3e9",
       "images": {
         "https://velog.velcdn.com/images/ilwha/post/2b50608e-49c6-42b9-9aa4-d7d9f8a7065a/image.png": {
           "content_type": "image/png",
@@ -80,12 +80,12 @@
           "size": 877948
         }
       },
-      "metadata_hash": "sha256:c821333a5ececd921d07c1b8866669f5847e925c4748d1de99fe5a06b31c308e",
+      "metadata_hash": "sha256:caf4cfa37058f6f97479ec5032626d87233cea95357f0f42e2cb794c07d3d5ae",
       "post_path": "_posts/2026-09-10-Paper-GPT-1-Improving-Language-Understanding-by-Generative-Pre-Training.md",
       "published_at": "2026-09-10T07:51:11.581Z",
-      "rendered_sha256": "sha256:08b6ef92ffb9bb73a29d1a5b7940e7e48f511ce49b089c946ca58c6dab091899",
+      "rendered_sha256": "sha256:ff1ceb86f54ab3763329cf1ec5a727f1cea3b6c39dab53ff94e3140f46d408fd",
       "source_slug": "Paper-GPT-1-Improving-Language-Understanding-by-Generative-Pre-Training",
-      "source_updated_at": "2026-12-09T05:24:01.379Z",
+      "source_updated_at": "2026-12-09T20:42:06.865Z",
       "source_url": "https://velog.io/@ilwha/Paper-GPT-1-Improving-Language-Understanding-by-Generative-Pre-Training",
       "thumbnail": {
         "content_type": "image/webp",
@@ -915,7 +915,7 @@
       "categories": [
         "Paper"
       ],
-      "content_hash": "sha256:9ec47d46d9d557bc13914abc0e85db5b19cec396b9c3412f2aa19b0a158baaa9",
+      "content_hash": "sha256:3222ef1a747741d6a2c5d2deca63d4d97c47552c51de84395a1d8e314ed4976c",
       "images": {
         "https://velog.velcdn.com/images/ilwha/post/065a5588-9dc8-4803-a4d7-3d9948050784/image.jpg": {
           "content_type": "image/jpeg",
@@ -972,12 +972,12 @@
           "size": 233750
         }
       },
-      "metadata_hash": "sha256:ac21550cfbbf56044b2ffde43991f5d348954931410e691e21fc40c9d1c26800",
+      "metadata_hash": "sha256:936c348de3bec382e2abea7fb0df88139fc3338b34487356982cda74556d1637",
       "post_path": "_posts/2026-12-04-Paper-LLaVA-Visual-Instruction-Tuning.md",
       "published_at": "2026-12-03T20:22:50.680Z",
-      "rendered_sha256": "sha256:e4f1c319ea2e7843cc84ad9be1c8ee95f4156991def5e6743d85e81f5b4d5be1",
+      "rendered_sha256": "sha256:55782a5c729979c0fcdd11099c6c6c30f2a466f1922999688eb902f68c18019a",
       "source_slug": "Paper-LLaVA-Visual-Instruction-Tuning",
-      "source_updated_at": "2026-12-09T10:28:45.246Z",
+      "source_updated_at": "2026-12-10T04:04:19.645Z",
       "source_url": "https://velog.io/@ilwha/Paper-LLaVA-Visual-Instruction-Tuning",
       "thumbnail": {
         "content_type": "image/webp",
