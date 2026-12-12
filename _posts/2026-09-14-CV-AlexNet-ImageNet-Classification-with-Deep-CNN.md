@@ -1,7 +1,7 @@
 ---
 title: "[Paper] AlexNet: ImageNet Classification with Deep CNN"
 date: 2026-09-14 03:27:08 +0900
-last_modified_at: 2026-12-09 00:41:27 +0900
+last_modified_at: 2026-12-12 09:31:57 +0900
 categories:
   - "Paper"
 thumbnail:

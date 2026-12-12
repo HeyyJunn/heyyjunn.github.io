@@ -1,7 +1,7 @@
 ---
 title: "[Paper] Vision Transformer: An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale"
 date: 2026-10-01 18:24:08 +0900
-last_modified_at: 2026-12-07 07:19:26 +0900
+last_modified_at: 2026-12-12 10:57:48 +0900
 categories:
   - "Paper"
 thumbnail:

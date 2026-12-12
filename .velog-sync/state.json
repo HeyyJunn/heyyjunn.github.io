@@ -182,7 +182,7 @@
       "categories": [
         "Paper"
       ],
-      "content_hash": "sha256:b308ec5bdd7c5e3b4b5d1086dd1fe4e72447a6693eac6c4f1a5212c663831964",
+      "content_hash": "sha256:4cc39aa7ff229a692f95372dd29303f20f06cc795fd1923635a4d05b4a2d01e0",
       "images": {
         "https://velog.velcdn.com/images/ilwha/post/067c79a6-5573-4a2c-ae2a-fc5ff2e4bad2/image.png": {
           "content_type": "image/png",
@@ -275,12 +275,12 @@
           "size": 75297
         }
       },
-      "metadata_hash": "sha256:409f8548c85b508f66733e3ae4f5b0834b9506ee4448209d1f23fec9e53727b6",
+      "metadata_hash": "sha256:ab2baf5ad0adaf19776b8a7cbb30a7c7455095bae7a413afeed57fb7c3ef7d27",
       "post_path": "_posts/2026-10-07-Paper-You-Only-Look-OnceUnified-Real-Time-Object-Detection.md",
       "published_at": "2026-10-06T17:10:22.630Z",
-      "rendered_sha256": "sha256:a49fd6760c5bdb4a4dd68764e5b00a3f1148f942dbc8aa4d1ef22634af45271b",
+      "rendered_sha256": "sha256:bdbee2a372fb5cebe18e1d70235539cd9a0fb4f14cf3d83b1a0ed94470aeeca2",
       "source_slug": "Paper-You-Only-Look-OnceUnified-Real-Time-Object-Detection",
-      "source_updated_at": "2026-12-06T07:53:41.766Z",
+      "source_updated_at": "2026-12-11T21:16:28.009Z",
       "source_url": "https://velog.io/@ilwha/Paper-You-Only-Look-OnceUnified-Real-Time-Object-Detection",
       "thumbnail": {
         "content_type": "image/webp",
@@ -373,7 +373,7 @@
       "categories": [
         "C++"
       ],
-      "content_hash": "sha256:69671f20cea4ceba79fc7328d6d9988e86ea7606200ea8fc8df6c95887f6a7ba",
+      "content_hash": "sha256:92adad1d63aa397be2dcc09ea9b1dec6e5693553bbe6e9bc12b13cf47a9dc319",
       "images": {
         "https://velog.velcdn.com/images/ilwha/post/b39a7b32-0625-486d-9bd2-d3f95b6d6eec/image.png": {
           "content_type": "image/png",
@@ -382,12 +382,12 @@
           "size": 46211
         }
       },
-      "metadata_hash": "sha256:54402161d0ea2fb496f9d6f64b0627019926e2e8d9dd275d6980d9de0b509d9e",
+      "metadata_hash": "sha256:1d98b1d042aced006cfb5bace4e373d286b96be9677cc2aeaa8bfea8e3e11721",
       "post_path": "_posts/2024-11-10-C-객체지향프로그래밍1-Inheritance-Override-vptrvtbl-downcasting-chapter-13-15.md",
       "published_at": "2024-11-10T08:04:38.183Z",
-      "rendered_sha256": "sha256:c5a7d8596768202a377fd3af530b7f50c4a02bd5a76ceb2020822d5a8b0511e4",
+      "rendered_sha256": "sha256:c7dcbc07579da0a048e9b6cdffe483f0f172369fa03275b49ecadab8914b1ae4",
       "source_slug": "C-객체지향프로그래밍1-Inheritance-Override-vptrvtbl-downcasting-chapter-13-15",
-      "source_updated_at": "2026-11-22T05:21:24.251Z",
+      "source_updated_at": "2026-12-11T23:08:16.802Z",
       "source_url": "https://velog.io/@ilwha/C-%EA%B0%9D%EC%B2%B4%EC%A7%80%ED%96%A5%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D1-Inheritance-Override-vptrvtbl-downcasting-chapter-13-15",
       "thumbnail": {
         "content_type": "image/jpeg",
@@ -994,7 +994,7 @@
       "categories": [
         "Paper"
       ],
-      "content_hash": "sha256:7c4d4277824edb48f8b2bcce10101eda5e321433a5c02b0dedb76954006f313d",
+      "content_hash": "sha256:05881c2e2ea689261ad79f14a463e417699f6c6acfbde096883d63025cea9a65",
       "images": {
         "https://velog.velcdn.com/images/ilwha/post/1bb8befa-61e7-4b2f-a3ce-e9828d9e3114/image.png": {
           "content_type": "image/png",
@@ -1063,12 +1063,12 @@
           "size": 99995
         }
       },
-      "metadata_hash": "sha256:4d27c39f509e10f98be65a99f49ce31810f07c677d248e65c7970c08f14290d4",
+      "metadata_hash": "sha256:25e5fe5a6ec6109893058f806647032b3e6618ec051b1e334e90f9707deef0c6",
       "post_path": "_posts/2026-09-14-CV-AlexNet-ImageNet-Classification-with-Deep-CNN.md",
       "published_at": "2026-09-13T18:27:08.793Z",
-      "rendered_sha256": "sha256:1f040b69799c06da8610f8b2da632343367378bebdd61386babef33f92d60302",
+      "rendered_sha256": "sha256:5b21e47608dd2893b92553edccba33ef4968a5a56f3c8980f693cd0e241f2c17",
       "source_slug": "Paper-AlexNet-ImageNet-Classification-with-Deep-CNN",
-      "source_updated_at": "2026-12-08T15:41:27.401Z",
+      "source_updated_at": "2026-12-12T00:31:57.335Z",
       "source_url": "https://velog.io/@ilwha/Paper-AlexNet-ImageNet-Classification-with-Deep-CNN",
       "thumbnail": {
         "content_type": "image/webp",
@@ -1125,7 +1125,7 @@
       "categories": [
         "Paper"
       ],
-      "content_hash": "sha256:2b9fd3ac0c6f7d3445a4ed2ee8e94777841ffce6f409fd115d83770f6929c99a",
+      "content_hash": "sha256:1393218a845a1008923f1a66e842fa5cb0f40a309a3ca2abf221b91b0bb7cd1c",
       "images": {
         "https://velog.velcdn.com/images/ilwha/post/12f4e646-efcc-473f-8de2-6188e997c48e/image.png": {
           "content_type": "image/png",
@@ -1176,12 +1176,12 @@
           "size": 126906
         }
       },
-      "metadata_hash": "sha256:2b80931a0f05ac13140dbdb0c470f6bedcf974c8119ecd05ed4721b78163d47d",
+      "metadata_hash": "sha256:dc0b9fecfb4eb9d12c8d813e35a091ccbb588b553ea55ca627a8478c0bd7b817",
       "post_path": "_posts/2026-10-01-Paper-Vision-Transformer-AN-IMAGE-IS-WORTH-16X16-WORDS-TRANSFORMERS-FOR-IMAGE-RECOGNITION-AT-SCALE.md",
       "published_at": "2026-10-01T09:24:08.068Z",
-      "rendered_sha256": "sha256:8b598b22c4a29ed8019653fa0ab7aa7b0938793587933d80cff7cd3fbb12a119",
+      "rendered_sha256": "sha256:ae27088ea4b7317f0291b298498ba7bb54023981ca925fdf935fa73aa68d82ec",
       "source_slug": "Paper-Vision-Transformer-An-Image-is-Worth-16x16-Words-Transformers-for-Image-Recognition-at-Scale",
-      "source_updated_at": "2026-12-06T22:19:26.632Z",
+      "source_updated_at": "2026-12-12T01:57:48.967Z",
       "source_url": "https://velog.io/@ilwha/Paper-Vision-Transformer-An-Image-is-Worth-16x16-Words-Transformers-for-Image-Recognition-at-Scale",
       "thumbnail": {
         "content_type": "image/webp",
