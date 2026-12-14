@@ -1,7 +1,7 @@
 ---
 title: "[Java] Polymorphism"
 date: 2025-03-14 20:31:33 +0900
-last_modified_at: 2026-10-16 21:27:43 +0900
+last_modified_at: 2026-12-14 13:59:18 +0900
 categories:
   - "Java"
 thumbnail:

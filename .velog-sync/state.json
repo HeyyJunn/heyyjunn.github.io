@@ -5,14 +5,14 @@
       "categories": [
         "React.JS"
       ],
-      "content_hash": "sha256:8f37410cd2857dcbbb009e1361d456464f27eab1fe9fcf2813a1e9519bb60f0c",
+      "content_hash": "sha256:6140c8ec701b1b758048d88dc618f5c04bf7c72089a966ba581182a143d1bd75",
       "images": {},
-      "metadata_hash": "sha256:c51a39fa3ebc147bd10042ce72574cd677174e39a27fcbdd86c2a64bc7b5565f",
+      "metadata_hash": "sha256:8d1801cd6f052874428d185ee2064b38a597ab541bf30a1c31d3a617ce6dcfaf",
       "post_path": "_posts/2025-02-02-React.JS-useReducer-useMemo-useCallback.md",
       "published_at": "2025-02-02T12:29:20.693Z",
-      "rendered_sha256": "sha256:d86f94d9406585740f95c3fcc5a609db3908435b3dacb931d351b3aef711bd73",
+      "rendered_sha256": "sha256:908943fcf58df48d5dd676190693cc04b024debb61f0774e741ee9c33f984c00",
       "source_slug": "React.JS-useReducer-useMemo-useCallback",
-      "source_updated_at": "2026-12-12T20:33:43.720Z",
+      "source_updated_at": "2026-12-14T05:06:52.206Z",
       "source_url": "https://velog.io/@ilwha/React.JS-useReducer-useMemo-useCallback",
       "thumbnail": {
         "content_type": "image/jpeg",
@@ -349,14 +349,14 @@
       "categories": [
         "Java"
       ],
-      "content_hash": "sha256:859e3fec087bca515e29b3d3d74af5c12eb4e8794f6f0e9bb577befc3f55b6dc",
+      "content_hash": "sha256:de8fd4568b7ac159d9aaa19abd0faf1dc83ec2e2af63e2deff30313717cd7883",
       "images": {},
-      "metadata_hash": "sha256:352a500c439056424265fd35482297fd287429392e353a5959a17e50b2e1b0e4",
+      "metadata_hash": "sha256:1bf9a69e863252213f8a8ecdf9f1cd489b0bd79f65036fcd1e5babb90620347c",
       "post_path": "_posts/2025-03-14-Java-Polymorphism.md",
       "published_at": "2025-03-14T11:31:33.993Z",
-      "rendered_sha256": "sha256:d2c089e8a5f8d4d932be3c1705224ab1177b868c01df7a3fc6bf0bc39a6b3b49",
+      "rendered_sha256": "sha256:6751337360b5918bb9d83a743c3e53757cc0286bed341f0ffcdfa1fe5e311632",
       "source_slug": "Java-Polymorphism",
-      "source_updated_at": "2026-10-16T12:27:43.687Z",
+      "source_updated_at": "2026-12-14T04:59:18.975Z",
       "source_url": "https://velog.io/@ilwha/Java-Polymorphism",
       "thumbnail": {
         "content_type": "image/jpeg",
@@ -1360,7 +1360,7 @@
     "8916fba7-4c88-4768-aa6a-374feba00f14": {
       "body_source": "graphql",
       "categories": [],
-      "content_hash": "sha256:d79310a56c96ece36095ed0fa59396d371d88d36ed1ac103a350d59e48b9c593",
+      "content_hash": "sha256:18aadab712abb48a8c61b4bdd712f374f5857c078d91595ab79d41ff904f4ca7",
       "images": {
         "https://velog.velcdn.com/images/ilwha/post/35ceb40b-78b2-404e-9721-709e33f225a8/image.png": {
           "content_type": "image/png",
@@ -1411,12 +1411,12 @@
           "size": 49195
         }
       },
-      "metadata_hash": "sha256:e218baa7bb093277d9823da91a7fd9db8b7fc4288aba0068fd26bec417823870",
+      "metadata_hash": "sha256:6a73ece1c0d5f6c010c3fc88619d22642e85c50545d8b5ff5ef0d26c196bce29",
       "post_path": "_posts/2025-07-03-Spring.md",
       "published_at": "2025-07-03T01:06:55.486Z",
-      "rendered_sha256": "sha256:afe71d67c7a929fe2bed428db25e7489bd710dabafb4a3ef0620a2be4b155d31",
+      "rendered_sha256": "sha256:d155fc1fcd1ed8d2bdd7d6b5c595a763f57afc27346506c16863bc619ec5a2c2",
       "source_slug": "Spring",
-      "source_updated_at": "2026-12-03T03:13:14.569Z",
+      "source_updated_at": "2026-12-14T04:34:20.539Z",
       "source_url": "https://velog.io/@ilwha/Spring",
       "thumbnail": {
         "content_type": "image/jpeg",
@@ -1706,7 +1706,7 @@
       "categories": [
         "Lab"
       ],
-      "content_hash": "sha256:bc746e7b5fd5251149bca4a9ddcd483068a78fdd5bf53cf0cf03f87eb9285616",
+      "content_hash": "sha256:c4fdff082eec6814bdd5f3fb2b5ffcd8264617fad8cacfd2e2028da82c957978",
       "images": {
         "https://velog.velcdn.com/images/ilwha/post/b66ab259-b143-42e2-92ad-5d002acda054/image.png": {
           "content_type": "image/png",
@@ -1715,12 +1715,12 @@
           "size": 252522
         }
       },
-      "metadata_hash": "sha256:c7c27b53501371228aef9238555a389653e3a842510dc5ae6edd52a60b49aea6",
+      "metadata_hash": "sha256:e9e10d00465db50b11e90c18728a107a55c3017a06ca5f7281ba64b8b8dd176f",
       "post_path": "_posts/2026-10-14-LAB-1014-Lab-Meeting.md",
       "published_at": "2026-10-14T05:04:26.676Z",
-      "rendered_sha256": "sha256:e451d695bb7cf9cc60aa7d54c1ebd55d0f1bc288f83fcc0b493a3358c67dc2f5",
+      "rendered_sha256": "sha256:29cc5a64164194d6133a681ed981514c6f1dc4beb5e13f85d0a48e92e1009221",
       "source_slug": "LAB-1014-Lab-Meeting",
-      "source_updated_at": "2026-12-08T15:41:44.345Z",
+      "source_updated_at": "2026-12-14T04:43:35.003Z",
       "source_url": "https://velog.io/@ilwha/LAB-1014-Lab-Meeting",
       "thumbnail": {
         "content_type": "image/png",
@@ -2575,14 +2575,14 @@
       "categories": [
         "Java"
       ],
-      "content_hash": "sha256:fc8d1bce383e4ee2df9ac8c61a5d13049e4f1deef22494ec66a53190fe8581f1",
+      "content_hash": "sha256:a2b5a42f6cfb219d36161249b524a556b798613ac937e2ede0da44cd0b27510a",
       "images": {},
-      "metadata_hash": "sha256:61a64515b76b1c22d9c75445387ed770bd4152c453eb13aafde8d9bc7584312b",
+      "metadata_hash": "sha256:65e12d0dbf481624f68680a6b86f1193d90af4ac3ae131a97c0b92e43d0e6085",
       "post_path": "_posts/2025-03-24-dvhiut7k.md",
       "published_at": "2025-03-23T15:29:31.798Z",
-      "rendered_sha256": "sha256:20261659c2cec5f1b53ce79b51b611408b87de8c74ffd86e3e11c0a37f6bec6c",
+      "rendered_sha256": "sha256:137a65fc53f09d496821ffc175805aa58e08922ddb3fd4b46e9940b83d17d078",
       "source_slug": "dvhiut7k",
-      "source_updated_at": "2026-12-08T15:41:41.540Z",
+      "source_updated_at": "2026-12-14T04:49:31.621Z",
       "source_url": "https://velog.io/@ilwha/dvhiut7k",
       "thumbnail": {
         "content_type": "image/jpeg",
@@ -2695,7 +2695,7 @@
       "categories": [
         "React.JS"
       ],
-      "content_hash": "sha256:9849c1178434b9183e97ce8393a42a413eb7c6c5f82cffdc753b6e27986cb54a",
+      "content_hash": "sha256:6cd210e6bd6c78c30342c1515de8cec882bbc7d513af43cb724b77c5ee7ce08d",
       "images": {
         "https://velog.velcdn.com/images/ilwha/post/9be990da-cdc1-4943-b837-903977731f2a/image.png": {
           "content_type": "image/png",
@@ -2716,12 +2716,12 @@
           "size": 47936
         }
       },
-      "metadata_hash": "sha256:7467665f05d330222e1f55c2f5a35c737a246954e5d0c032c948bc2adf3128f5",
+      "metadata_hash": "sha256:67702904026731e29b639848ffbf8196866d671c593b5ac1dadce83c95c8ecf1",
       "post_path": "_posts/2025-01-26-React.JS-Mini-Project-Todo-List.md",
       "published_at": "2025-01-25T17:59:28.475Z",
-      "rendered_sha256": "sha256:956be40bb620723c5e2671c4bcb63388999a222b54ab90514b448961be05c347",
+      "rendered_sha256": "sha256:e9ecdb7caca73c48339be3ef40c0c97b9d885c273a880716e9b24a4052555180",
       "source_slug": "React.JS-Mini-Project-Todo-List",
-      "source_updated_at": "2026-12-07T13:25:55.609Z",
+      "source_updated_at": "2026-12-14T05:08:58.398Z",
       "source_url": "https://velog.io/@ilwha/React.JS-Mini-Project-Todo-List",
       "thumbnail": {
         "content_type": "image/jpeg",
