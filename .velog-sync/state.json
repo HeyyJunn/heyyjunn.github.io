@@ -1125,7 +1125,7 @@
       "categories": [
         "Paper"
       ],
-      "content_hash": "sha256:1393218a845a1008923f1a66e842fa5cb0f40a309a3ca2abf221b91b0bb7cd1c",
+      "content_hash": "sha256:7d36177bd01c041ffc7ef65f3202402abd4fdbfcb0d1861cc644d28d3b224c01",
       "images": {
         "https://velog.velcdn.com/images/ilwha/post/12f4e646-efcc-473f-8de2-6188e997c48e/image.png": {
           "content_type": "image/png",
@@ -1176,12 +1176,12 @@
           "size": 126906
         }
       },
-      "metadata_hash": "sha256:dc0b9fecfb4eb9d12c8d813e35a091ccbb588b553ea55ca627a8478c0bd7b817",
+      "metadata_hash": "sha256:b03724f70399a4593694ccb5f80f7a2ccc341db7aa1dff477cf27c0135843041",
       "post_path": "_posts/2026-10-01-Paper-Vision-Transformer-AN-IMAGE-IS-WORTH-16X16-WORDS-TRANSFORMERS-FOR-IMAGE-RECOGNITION-AT-SCALE.md",
       "published_at": "2026-10-01T09:24:08.068Z",
-      "rendered_sha256": "sha256:ae27088ea4b7317f0291b298498ba7bb54023981ca925fdf935fa73aa68d82ec",
+      "rendered_sha256": "sha256:cb7591310575c81ef65b51dca734a2170534edacbeb1ed506ce588febb512d65",
       "source_slug": "Paper-Vision-Transformer-An-Image-is-Worth-16x16-Words-Transformers-for-Image-Recognition-at-Scale",
-      "source_updated_at": "2026-12-12T01:57:48.967Z",
+      "source_updated_at": "2026-12-14T17:06:49.723Z",
       "source_url": "https://velog.io/@ilwha/Paper-Vision-Transformer-An-Image-is-Worth-16x16-Words-Transformers-for-Image-Recognition-at-Scale",
       "thumbnail": {
         "content_type": "image/webp",
