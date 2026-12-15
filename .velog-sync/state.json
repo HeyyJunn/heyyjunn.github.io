@@ -2240,7 +2240,7 @@
     "ca010783-034c-45e4-9551-5aecfa373dbe": {
       "body_source": "graphql",
       "categories": [],
-      "content_hash": "sha256:a9459e647d3ebd57734bf96ef180f543d20e0589f38e0b8bb4e1dd5323e22654",
+      "content_hash": "sha256:bbcb8380c56978e227d781618d588a23ccc4cb2d9d3772f1cbde52dd608a26ff",
       "images": {
         "https://velog.velcdn.com/images/ilwha/post/4393a409-495c-48da-84a2-382680a4f25f/image.png": {
           "content_type": "image/png",
@@ -2261,12 +2261,12 @@
           "size": 59923
         }
       },
-      "metadata_hash": "sha256:0747bffa480f8d3199a5daa08deeb1d51301b3320f4ee134c5ec32313a3cc76d",
+      "metadata_hash": "sha256:9083926054ff3c0b212d0bf671398d4d0d7de7b5bf706f52c6ac15549bcbcf65",
       "post_path": "_posts/2025-05-06-Spring-내가-보려고-만든-MVC.md",
       "published_at": "2025-05-06T07:12:07.910Z",
-      "rendered_sha256": "sha256:3192cb6ac0c45b8ee856ba5c8542f9a8fd72f107993200cc375aa42167ee1f1a",
+      "rendered_sha256": "sha256:e3380eb29ac5009d1fd83463a612098deca77ae42a824c00b1d9b0d36c3781a5",
       "source_slug": "Spring-내가-보려고-만든-MVC",
-      "source_updated_at": "2026-11-21T11:19:52.420Z",
+      "source_updated_at": "2026-12-15T08:41:54.643Z",
       "source_url": "https://velog.io/@ilwha/Spring-%EB%82%B4%EA%B0%80-%EB%B3%B4%EB%A0%A4%EA%B3%A0-%EB%A7%8C%EB%93%A0-MVC",
       "thumbnail": {
         "content_type": "image/jpeg",
