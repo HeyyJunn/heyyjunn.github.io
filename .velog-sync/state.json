@@ -915,7 +915,7 @@
       "categories": [
         "Paper"
       ],
-      "content_hash": "sha256:3222ef1a747741d6a2c5d2deca63d4d97c47552c51de84395a1d8e314ed4976c",
+      "content_hash": "sha256:3a8285bb9ea7bfc379b4d28977a2fb5da49fa15e578dd5c2b4ba8b5113767f11",
       "images": {
         "https://velog.velcdn.com/images/ilwha/post/065a5588-9dc8-4803-a4d7-3d9948050784/image.jpg": {
           "content_type": "image/jpeg",
@@ -972,12 +972,12 @@
           "size": 233750
         }
       },
-      "metadata_hash": "sha256:936c348de3bec382e2abea7fb0df88139fc3338b34487356982cda74556d1637",
+      "metadata_hash": "sha256:d5344f068d9a8e457ebd04cd081e8130560a8ab4fc770562d7458c3f90b27389",
       "post_path": "_posts/2026-12-04-Paper-LLaVA-Visual-Instruction-Tuning.md",
       "published_at": "2026-12-03T20:22:50.680Z",
-      "rendered_sha256": "sha256:55782a5c729979c0fcdd11099c6c6c30f2a466f1922999688eb902f68c18019a",
+      "rendered_sha256": "sha256:958228055bf6cdb9135c0e54272b9f5437a552c71296d94e1c90b516d8f5dd57",
       "source_slug": "Paper-LLaVA-Visual-Instruction-Tuning",
-      "source_updated_at": "2026-12-10T04:04:19.645Z",
+      "source_updated_at": "2026-12-16T16:52:31.453Z",
       "source_url": "https://velog.io/@ilwha/Paper-LLaVA-Visual-Instruction-Tuning",
       "thumbnail": {
         "content_type": "image/webp",
