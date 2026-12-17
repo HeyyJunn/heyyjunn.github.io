@@ -1,7 +1,7 @@
 ---
 title: "[Paper] LLaVA: Visual Instruction Tuning"
 date: 2026-12-04 05:22:50 +0900
-last_modified_at: 2026-12-17 01:52:31 +0900
+last_modified_at: 2026-12-18 02:04:00 +0900
 categories:
   - "Paper"
 thumbnail:

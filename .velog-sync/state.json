@@ -915,7 +915,7 @@
       "categories": [
         "Paper"
       ],
-      "content_hash": "sha256:3a8285bb9ea7bfc379b4d28977a2fb5da49fa15e578dd5c2b4ba8b5113767f11",
+      "content_hash": "sha256:852e9da646fa42bd940d1c1a23c448b01db1bf300d61298a4a01bb13d99c1d99",
       "images": {
         "https://velog.velcdn.com/images/ilwha/post/065a5588-9dc8-4803-a4d7-3d9948050784/image.jpg": {
           "content_type": "image/jpeg",
@@ -972,12 +972,12 @@
           "size": 233750
         }
       },
-      "metadata_hash": "sha256:d5344f068d9a8e457ebd04cd081e8130560a8ab4fc770562d7458c3f90b27389",
+      "metadata_hash": "sha256:fe35922c27f1bf6c9fa053d9d8d9ea079a628ad1f680beab06af1efc40d7eec2",
       "post_path": "_posts/2026-12-04-Paper-LLaVA-Visual-Instruction-Tuning.md",
       "published_at": "2026-12-03T20:22:50.680Z",
-      "rendered_sha256": "sha256:958228055bf6cdb9135c0e54272b9f5437a552c71296d94e1c90b516d8f5dd57",
+      "rendered_sha256": "sha256:6eda6effddbc9ac6c8c35cfeae5f20f3fb6c02e027eb5a0b86e6e8cef3f512e1",
       "source_slug": "Paper-LLaVA-Visual-Instruction-Tuning",
-      "source_updated_at": "2026-12-16T16:52:31.453Z",
+      "source_updated_at": "2026-12-17T17:04:00.480Z",
       "source_url": "https://velog.io/@ilwha/Paper-LLaVA-Visual-Instruction-Tuning",
       "thumbnail": {
         "content_type": "image/webp",
@@ -2305,7 +2305,7 @@
     "dbf10a73-b92c-48ca-8964-642ef5cdc591": {
       "body_source": "graphql",
       "categories": [],
-      "content_hash": "sha256:26ff607526adae47f07f5d7424f525117ee7fb6c510beafdab2eccb4ffc91ec5",
+      "content_hash": "sha256:5b009424509b2a5b61438bd2d5615d250afb890f4706fb0a5decab8cbef91f30",
       "images": {
         "https://velog.velcdn.com/images/ilwha/post/35ceb40b-78b2-404e-9721-709e33f225a8/image.png": {
           "content_type": "image/png",
@@ -2356,12 +2356,12 @@
           "size": 49195
         }
       },
-      "metadata_hash": "sha256:a7e2f01511ca86a1ae1e591844bc5c1536e97094e3e959cc5bd73884551331a5",
+      "metadata_hash": "sha256:5a28fb91197a4a7087d6637b3cfddbd66a18f84fe7f7ce8258a22232379c3018",
       "post_path": "_posts/2025-07-09-Spring-Spring-Boot-기본-용어-정리.md",
       "published_at": "2025-07-09T10:50:53.174Z",
-      "rendered_sha256": "sha256:c7f0bd9c4e7b967743babf6a0b82a640e62969d5967fece6a32a3907908c622b",
+      "rendered_sha256": "sha256:7d4d3d8e6e3ba3ae26c705d5d37bc9ff703f9da5a43dba79036e8fa75a27be67",
       "source_slug": "Spring-Spring-Boot-기본-용어-정리",
-      "source_updated_at": "2026-12-11T16:12:20.690Z",
+      "source_updated_at": "2026-12-17T16:20:56.326Z",
       "source_url": "https://velog.io/@ilwha/Spring-Spring-Boot-%EA%B8%B0%EB%B3%B8-%EC%9A%A9%EC%96%B4-%EC%A0%95%EB%A6%AC",
       "thumbnail": {
         "content_type": "image/png",
