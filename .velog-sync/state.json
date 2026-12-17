@@ -2240,7 +2240,7 @@
     "ca010783-034c-45e4-9551-5aecfa373dbe": {
       "body_source": "graphql",
       "categories": [],
-      "content_hash": "sha256:bbcb8380c56978e227d781618d588a23ccc4cb2d9d3772f1cbde52dd608a26ff",
+      "content_hash": "sha256:08a0c4ae7a9d68776e401327a5b5acada69aeea555c6f106ed34b4be60b8b1b4",
       "images": {
         "https://velog.velcdn.com/images/ilwha/post/4393a409-495c-48da-84a2-382680a4f25f/image.png": {
           "content_type": "image/png",
@@ -2261,12 +2261,12 @@
           "size": 59923
         }
       },
-      "metadata_hash": "sha256:9083926054ff3c0b212d0bf671398d4d0d7de7b5bf706f52c6ac15549bcbcf65",
+      "metadata_hash": "sha256:984b5d781d43738974e8682f2089a48b89847f73376991da7d91fe02da779854",
       "post_path": "_posts/2025-05-06-Spring-내가-보려고-만든-MVC.md",
       "published_at": "2025-05-06T07:12:07.910Z",
-      "rendered_sha256": "sha256:e3380eb29ac5009d1fd83463a612098deca77ae42a824c00b1d9b0d36c3781a5",
+      "rendered_sha256": "sha256:52721ea4e966b2a27268694d1b88e3607ce98f69fd40ce91344a171060519b2f",
       "source_slug": "Spring-내가-보려고-만든-MVC",
-      "source_updated_at": "2026-12-15T08:41:54.643Z",
+      "source_updated_at": "2026-12-17T19:33:58.347Z",
       "source_url": "https://velog.io/@ilwha/Spring-%EB%82%B4%EA%B0%80-%EB%B3%B4%EB%A0%A4%EA%B3%A0-%EB%A7%8C%EB%93%A0-MVC",
       "thumbnail": {
         "content_type": "image/jpeg",
@@ -2283,14 +2283,14 @@
       "categories": [
         "Java"
       ],
-      "content_hash": "sha256:1b16db1f4ef2facf9bbfa120ecdcdefa25e1c0ca1c15d5904919ff78cd90dd9d",
+      "content_hash": "sha256:a0f4e58cdcb28bf9ad8a96cc581e1f7da66eb023097ca3cbabc22d0a7fa3edf3",
       "images": {},
-      "metadata_hash": "sha256:66f700cb469d0c2e02eee6d7550bd115c98cd0903f4093ab049af84dbdc031e9",
+      "metadata_hash": "sha256:73318e9191ef0bb22f524328c2a683a7c634b7b2947aa6c2f2825ac5d7ef6281",
       "post_path": "_posts/2025-03-18-Java-Object-Class-Immutable-Object.md",
       "published_at": "2025-03-18T09:56:00.530Z",
-      "rendered_sha256": "sha256:c52d5ae533180f97864a1a667fb16d705ae2bca90886ca41e39fe83579ea9353",
+      "rendered_sha256": "sha256:49111e438e9d9fa7436542f73575eb1abd4097e91082ee87434b4b9880d6e371",
       "source_slug": "Java-Object-Class-Immutable-Object",
-      "source_updated_at": "2026-12-09T11:58:42.600Z",
+      "source_updated_at": "2026-12-17T19:38:05.744Z",
       "source_url": "https://velog.io/@ilwha/Java-Object-Class-Immutable-Object",
       "thumbnail": {
         "content_type": "image/jpeg",
