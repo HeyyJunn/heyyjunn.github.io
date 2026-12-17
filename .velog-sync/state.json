@@ -182,7 +182,7 @@
       "categories": [
         "Paper"
       ],
-      "content_hash": "sha256:4cc39aa7ff229a692f95372dd29303f20f06cc795fd1923635a4d05b4a2d01e0",
+      "content_hash": "sha256:fbc8b9a01e3645f71fa4876cb4788ba05eb8eb78bd8238352b27f1ea5dba5ef7",
       "images": {
         "https://velog.velcdn.com/images/ilwha/post/067c79a6-5573-4a2c-ae2a-fc5ff2e4bad2/image.png": {
           "content_type": "image/png",
@@ -275,12 +275,12 @@
           "size": 75297
         }
       },
-      "metadata_hash": "sha256:ab2baf5ad0adaf19776b8a7cbb30a7c7455095bae7a413afeed57fb7c3ef7d27",
+      "metadata_hash": "sha256:f85cdba805bfa6cc8cb5fc7655a5a2f4a4a45a88c23600409da02829cb8d1268",
       "post_path": "_posts/2026-10-07-Paper-You-Only-Look-OnceUnified-Real-Time-Object-Detection.md",
       "published_at": "2026-10-06T17:10:22.630Z",
-      "rendered_sha256": "sha256:bdbee2a372fb5cebe18e1d70235539cd9a0fb4f14cf3d83b1a0ed94470aeeca2",
+      "rendered_sha256": "sha256:3210b9a2c6cdcafc7687262c2231c9eef288c58265405498065254816c67202b",
       "source_slug": "Paper-You-Only-Look-OnceUnified-Real-Time-Object-Detection",
-      "source_updated_at": "2026-12-11T21:16:28.009Z",
+      "source_updated_at": "2026-12-17T11:58:45.719Z",
       "source_url": "https://velog.io/@ilwha/Paper-You-Only-Look-OnceUnified-Real-Time-Object-Detection",
       "thumbnail": {
         "content_type": "image/webp",
@@ -2015,7 +2015,7 @@
       "categories": [
         "Multimodal"
       ],
-      "content_hash": "sha256:359e5376046e403d72dc03b33cfa1ada296f7ae76f77089ff2f12706c7ffa137",
+      "content_hash": "sha256:7440ab3657264a9347b45e95614f0bf066acad76bfc3e9af9fddf3425a336c7d",
       "images": {
         "https://velog.velcdn.com/images/ilwha/post/0f6e57cd-fdde-4d0d-9a0f-40dbaa8ef8c9/image.png": {
           "content_type": "image/png",
@@ -2132,12 +2132,12 @@
           "size": 528213
         }
       },
-      "metadata_hash": "sha256:373414c34ff7d273e7ad73dad055b580d40d65f5d22c8ff15190fd9992bef34f",
+      "metadata_hash": "sha256:df2658ef07b7e95ec303c0c7ed34e6e654862da329cdd3a6e6e40417a3a59ae4",
       "post_path": "_posts/2026-09-17-Multimodal-Hugging-Face-Community-Computer-Vision-Course-Multimodal-Tasks-and-Models.md",
       "published_at": "2026-09-16T19:12:03.413Z",
-      "rendered_sha256": "sha256:3c2a91d3d615f09a2989fad2589b30e1b752d7892e55879e795591c568a7779b",
+      "rendered_sha256": "sha256:413e80ef7375779c51493dff664d58f42f01b1cd0044671eb81f243fa41f9ce5",
       "source_slug": "Multimodal-Hugging-Face-Community-Computer-Vision-Course-Multimodal-Tasks-and-Models",
-      "source_updated_at": "2026-12-11T13:37:12.272Z",
+      "source_updated_at": "2026-12-17T10:15:35.997Z",
       "source_url": "https://velog.io/@ilwha/Multimodal-Hugging-Face-Community-Computer-Vision-Course-Multimodal-Tasks-and-Models",
       "thumbnail": {
         "content_type": "image/webp",
