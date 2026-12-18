@@ -5,14 +5,14 @@
       "categories": [
         "React.JS"
       ],
-      "content_hash": "sha256:6140c8ec701b1b758048d88dc618f5c04bf7c72089a966ba581182a143d1bd75",
+      "content_hash": "sha256:7bcb982f52f960dfcc61b2b9d66a8a8996b3da5fde5727064281a0e404eb7c33",
       "images": {},
-      "metadata_hash": "sha256:8d1801cd6f052874428d185ee2064b38a597ab541bf30a1c31d3a617ce6dcfaf",
+      "metadata_hash": "sha256:4ede6f8aab9a1d60d0b8b1a5f64d07336b1d6da2ada795339b175121948bc01f",
       "post_path": "_posts/2025-02-02-React.JS-useReducer-useMemo-useCallback.md",
       "published_at": "2025-02-02T12:29:20.693Z",
-      "rendered_sha256": "sha256:908943fcf58df48d5dd676190693cc04b024debb61f0774e741ee9c33f984c00",
+      "rendered_sha256": "sha256:6f9f7caee654b302628796f17a2db60bce8b537cf3360afd19ddbba380406fc2",
       "source_slug": "React.JS-useReducer-useMemo-useCallback",
-      "source_updated_at": "2026-12-14T05:06:52.206Z",
+      "source_updated_at": "2026-12-18T12:05:10.590Z",
       "source_url": "https://velog.io/@ilwha/React.JS-useReducer-useMemo-useCallback",
       "thumbnail": {
         "content_type": "image/jpeg",
