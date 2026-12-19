@@ -2015,7 +2015,7 @@
       "categories": [
         "Multimodal"
       ],
-      "content_hash": "sha256:7440ab3657264a9347b45e95614f0bf066acad76bfc3e9af9fddf3425a336c7d",
+      "content_hash": "sha256:d614b9799b8aface28fa1d65e38d4df9f28685dad4049dcecfffc5ef6b48adf7",
       "images": {
         "https://velog.velcdn.com/images/ilwha/post/0f6e57cd-fdde-4d0d-9a0f-40dbaa8ef8c9/image.png": {
           "content_type": "image/png",
@@ -2132,12 +2132,12 @@
           "size": 528213
         }
       },
-      "metadata_hash": "sha256:df2658ef07b7e95ec303c0c7ed34e6e654862da329cdd3a6e6e40417a3a59ae4",
+      "metadata_hash": "sha256:80fa363deb0e64e6ae794855728caf5caa5932894761ea09fb34790e6dceeac6",
       "post_path": "_posts/2026-09-17-Multimodal-Hugging-Face-Community-Computer-Vision-Course-Multimodal-Tasks-and-Models.md",
       "published_at": "2026-09-16T19:12:03.413Z",
-      "rendered_sha256": "sha256:413e80ef7375779c51493dff664d58f42f01b1cd0044671eb81f243fa41f9ce5",
+      "rendered_sha256": "sha256:9a0a14510cf019ec098877da0e34a610ef00d23edc8bf8ca5e79ac903c75f017",
       "source_slug": "Multimodal-Hugging-Face-Community-Computer-Vision-Course-Multimodal-Tasks-and-Models",
-      "source_updated_at": "2026-12-17T10:15:35.997Z",
+      "source_updated_at": "2026-12-19T20:15:40.293Z",
       "source_url": "https://velog.io/@ilwha/Multimodal-Hugging-Face-Community-Computer-Vision-Course-Multimodal-Tasks-and-Models",
       "thumbnail": {
         "content_type": "image/webp",
