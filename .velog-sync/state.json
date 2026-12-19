@@ -373,7 +373,7 @@
       "categories": [
         "C++"
       ],
-      "content_hash": "sha256:92adad1d63aa397be2dcc09ea9b1dec6e5693553bbe6e9bc12b13cf47a9dc319",
+      "content_hash": "sha256:b272e7cd54e4f5cb38d56617cb2174ceb70a0ff3d96a86489613dcba96027984",
       "images": {
         "https://velog.velcdn.com/images/ilwha/post/b39a7b32-0625-486d-9bd2-d3f95b6d6eec/image.png": {
           "content_type": "image/png",
@@ -382,12 +382,12 @@
           "size": 46211
         }
       },
-      "metadata_hash": "sha256:1d98b1d042aced006cfb5bace4e373d286b96be9677cc2aeaa8bfea8e3e11721",
+      "metadata_hash": "sha256:9757595d7a06a381db257f264c670513f93259540860ee718a996544a6361f05",
       "post_path": "_posts/2024-11-10-C-객체지향프로그래밍1-Inheritance-Override-vptrvtbl-downcasting-chapter-13-15.md",
       "published_at": "2024-11-10T08:04:38.183Z",
-      "rendered_sha256": "sha256:c7dcbc07579da0a048e9b6cdffe483f0f172369fa03275b49ecadab8914b1ae4",
+      "rendered_sha256": "sha256:586283ebab0c58a5976ad3afd26f0b06d684e076533814a1866974c382dc7bcc",
       "source_slug": "C-객체지향프로그래밍1-Inheritance-Override-vptrvtbl-downcasting-chapter-13-15",
-      "source_updated_at": "2026-12-11T23:08:16.802Z",
+      "source_updated_at": "2026-12-19T06:47:50.223Z",
       "source_url": "https://velog.io/@ilwha/C-%EA%B0%9D%EC%B2%B4%EC%A7%80%ED%96%A5%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D1-Inheritance-Override-vptrvtbl-downcasting-chapter-13-15",
       "thumbnail": {
         "content_type": "image/jpeg",
@@ -2478,7 +2478,7 @@
       "categories": [
         "Paper"
       ],
-      "content_hash": "sha256:4052a37390b0144a31ed279c3f718d2ecc55baa95f24763dd47c664466182908",
+      "content_hash": "sha256:77c6b5f80f275fdfc8986cbf064664be5729acb7ac3e5b49190960bfea734b27",
       "images": {
         "https://velog.velcdn.com/images/ilwha/post/06eea5ba-db0a-4e4c-ad15-092860c6fb5c/image.png": {
           "content_type": "image/png",
@@ -2553,12 +2553,12 @@
           "size": 338871
         }
       },
-      "metadata_hash": "sha256:a24a5ba6ce568fc9e86116d5e93103b6dc236e9120f805b8761fef73748769c0",
+      "metadata_hash": "sha256:ae53999d8bbc8598b2e5680b38026b8e9c1d149edd29eda9f2697151eeed72e6",
       "post_path": "_posts/2026-09-10-Paper-LoRA-Low-Rank-Adaptation-of-Large-Language-Models.md",
       "published_at": "2026-09-10T07:06:03.076Z",
-      "rendered_sha256": "sha256:919f49775b1bcb5e0dc402c01342a9427ef4c5493727a7549cbdf6f03b977a4e",
+      "rendered_sha256": "sha256:8e042501fd05c49b88e6468fafe669cf0ef499f388d76432adda8a8c8a890895",
       "source_slug": "Paper-LoRA-Low-Rank-Adaptation-of-Large-Language-Models",
-      "source_updated_at": "2026-12-08T15:41:27.485Z",
+      "source_updated_at": "2026-12-19T03:13:17.948Z",
       "source_url": "https://velog.io/@ilwha/Paper-LoRA-Low-Rank-Adaptation-of-Large-Language-Models",
       "thumbnail": {
         "content_type": "image/webp",
