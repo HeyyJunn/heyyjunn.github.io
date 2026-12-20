@@ -994,7 +994,7 @@
       "categories": [
         "Paper"
       ],
-      "content_hash": "sha256:05881c2e2ea689261ad79f14a463e417699f6c6acfbde096883d63025cea9a65",
+      "content_hash": "sha256:677422541efc2fcc7cece6e5edb4fddf8540eda32f9dbb7fcc0358f3b752475a",
       "images": {
         "https://velog.velcdn.com/images/ilwha/post/1bb8befa-61e7-4b2f-a3ce-e9828d9e3114/image.png": {
           "content_type": "image/png",
@@ -1063,12 +1063,12 @@
           "size": 99995
         }
       },
-      "metadata_hash": "sha256:25e5fe5a6ec6109893058f806647032b3e6618ec051b1e334e90f9707deef0c6",
+      "metadata_hash": "sha256:d7879fde974922868661f8ac8a96e37e0b7a2c3bff2e0c1b1f194111c8d3205c",
       "post_path": "_posts/2026-09-14-CV-AlexNet-ImageNet-Classification-with-Deep-CNN.md",
       "published_at": "2026-09-13T18:27:08.793Z",
-      "rendered_sha256": "sha256:5b21e47608dd2893b92553edccba33ef4968a5a56f3c8980f693cd0e241f2c17",
+      "rendered_sha256": "sha256:e263063689521673e8e19bc26f42a283acdf35d399c6b3ebcbf0dc95d7a1cbc3",
       "source_slug": "Paper-AlexNet-ImageNet-Classification-with-Deep-CNN",
-      "source_updated_at": "2026-12-12T00:31:57.335Z",
+      "source_updated_at": "2026-12-20T07:03:53.527Z",
       "source_url": "https://velog.io/@ilwha/Paper-AlexNet-ImageNet-Classification-with-Deep-CNN",
       "thumbnail": {
         "content_type": "image/webp",
