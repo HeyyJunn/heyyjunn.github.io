@@ -1,7 +1,7 @@
 ---
 title: "[Paper] You Only Look Once:\nUnified, Real-Time Object Detection"
 date: 2026-10-07 02:10:22 +0900
-last_modified_at: 2026-12-17 20:58:45 +0900
+last_modified_at: 2026-12-21 09:09:28 +0900
 categories:
   - "Paper"
 thumbnail:

@@ -182,7 +182,7 @@
       "categories": [
         "Paper"
       ],
-      "content_hash": "sha256:fbc8b9a01e3645f71fa4876cb4788ba05eb8eb78bd8238352b27f1ea5dba5ef7",
+      "content_hash": "sha256:04ab486fbb5b0792934e0c43bd8d97b2d6d556d41bee9c6df87aed1db1a1bf6f",
       "images": {
         "https://velog.velcdn.com/images/ilwha/post/067c79a6-5573-4a2c-ae2a-fc5ff2e4bad2/image.png": {
           "content_type": "image/png",
@@ -275,12 +275,12 @@
           "size": 75297
         }
       },
-      "metadata_hash": "sha256:f85cdba805bfa6cc8cb5fc7655a5a2f4a4a45a88c23600409da02829cb8d1268",
+      "metadata_hash": "sha256:6f2b16e26c5c847e0498140cc99483a0168ef2b782351c7d7b5e6afd47d3a6de",
       "post_path": "_posts/2026-10-07-Paper-You-Only-Look-OnceUnified-Real-Time-Object-Detection.md",
       "published_at": "2026-10-06T17:10:22.630Z",
-      "rendered_sha256": "sha256:3210b9a2c6cdcafc7687262c2231c9eef288c58265405498065254816c67202b",
+      "rendered_sha256": "sha256:e03b5076ab2358a3b92b3528d79dfa138d7e23cdf1639d00706761db6658e9d0",
       "source_slug": "Paper-You-Only-Look-OnceUnified-Real-Time-Object-Detection",
-      "source_updated_at": "2026-12-17T11:58:45.719Z",
+      "source_updated_at": "2026-12-21T00:09:28.762Z",
       "source_url": "https://velog.io/@ilwha/Paper-You-Only-Look-OnceUnified-Real-Time-Object-Detection",
       "thumbnail": {
         "content_type": "image/webp",
@@ -574,7 +574,7 @@
       "categories": [
         "Paper"
       ],
-      "content_hash": "sha256:d2e8d03bbf5700469883249a11ca07f881d5de4abef9fa894bd08902b590e7e4",
+      "content_hash": "sha256:7a54bb0670453aa1a373699c41c4ee031eaba53c889672ab51c7d0cd2a077548",
       "images": {
         "https://velog.velcdn.com/images/ilwha/post/11071c5f-9431-429f-9ded-52f2658ef328/image.png": {
           "content_type": "image/png",
@@ -763,12 +763,12 @@
           "size": 21422
         }
       },
-      "metadata_hash": "sha256:5ec59d60465f373a2025aae786149a03e11320cb599c90985a90c64ef6ec506d",
+      "metadata_hash": "sha256:f1ace801d4c225eaecca1734ef6489ce8baa206a2e811963f14b4184084800fd",
       "post_path": "_posts/2026-11-05-Paper-DDPM-Denoising-Diffusion-Probabilistic-Models.md",
       "published_at": "2026-11-05T02:10:17.805Z",
-      "rendered_sha256": "sha256:de913d793a056da8fa491c0e8cc756aaf1f5d7bfdb520b37185492e0f66e7b0c",
+      "rendered_sha256": "sha256:dcc7a32e01f1f1a8462bd4e8466d2b1c41aaccf422bc1cc2538fb888019dc9d4",
       "source_slug": "Paper-DDPM-Denoising-Diffusion-Probabilistic-Models",
-      "source_updated_at": "2026-12-08T12:25:43.836Z",
+      "source_updated_at": "2026-12-21T00:09:23.410Z",
       "source_url": "https://velog.io/@ilwha/Paper-DDPM-Denoising-Diffusion-Probabilistic-Models",
       "thumbnail": {
         "content_type": "image/webp",
@@ -915,7 +915,7 @@
       "categories": [
         "Paper"
       ],
-      "content_hash": "sha256:852e9da646fa42bd940d1c1a23c448b01db1bf300d61298a4a01bb13d99c1d99",
+      "content_hash": "sha256:f05f6419160315c1a99ea676fb37a8d7b7a70a27d8e53786646de1434e9a25a2",
       "images": {
         "https://velog.velcdn.com/images/ilwha/post/065a5588-9dc8-4803-a4d7-3d9948050784/image.jpg": {
           "content_type": "image/jpeg",
@@ -972,12 +972,12 @@
           "size": 233750
         }
       },
-      "metadata_hash": "sha256:fe35922c27f1bf6c9fa053d9d8d9ea079a628ad1f680beab06af1efc40d7eec2",
+      "metadata_hash": "sha256:716be009b4468f9de738f6b61b0c71983f32af7fdf09e22d30f457993e4cdaec",
       "post_path": "_posts/2026-12-04-Paper-LLaVA-Visual-Instruction-Tuning.md",
       "published_at": "2026-12-03T20:22:50.680Z",
-      "rendered_sha256": "sha256:6eda6effddbc9ac6c8c35cfeae5f20f3fb6c02e027eb5a0b86e6e8cef3f512e1",
+      "rendered_sha256": "sha256:e5883d7d25a249c265fe49429a2a239d0f60e58ead302a0d0955432c2a42c73b",
       "source_slug": "Paper-LLaVA-Visual-Instruction-Tuning",
-      "source_updated_at": "2026-12-17T17:04:00.480Z",
+      "source_updated_at": "2026-12-21T00:12:23.809Z",
       "source_url": "https://velog.io/@ilwha/Paper-LLaVA-Visual-Instruction-Tuning",
       "thumbnail": {
         "content_type": "image/webp",
