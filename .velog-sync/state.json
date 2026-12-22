@@ -2237,6 +2237,23 @@
       "source_url": "https://velog.io/@ilwha/DataStructures-Selection-Sort",
       "title": "[Data_Structures] Selection Sort"
     },
+    "c4e79a68-77a3-40bb-aea6-ec6499ea2f76": {
+      "body_source": "graphql",
+      "categories": [
+        "PyTorch & Hugging Face"
+      ],
+      "content_hash": "sha256:68414d7e848b3db3c445188b515f90df02a8bd909d4116e7a999c54694cf53ad",
+      "images": {},
+      "metadata_hash": "sha256:c936d255986e38657a4cdda5a24e75c5f107f2bb211f324a5f17568fdcfa8ddd",
+      "post_path": "_posts/2026-12-22-PyTorch-파이토치-기본-익히기.md",
+      "published_at": "2026-12-22T01:31:44.099Z",
+      "rendered_sha256": "sha256:f0f0ef78f4a27bc9639d6497a2bbf9afadcd58327c4be896093859e999f3a216",
+      "source_slug": "PyTorch-파이토치-기본-익히기",
+      "source_updated_at": "2026-12-22T01:31:44.099Z",
+      "source_url": "https://velog.io/@ilwha/PyTorch-%ED%8C%8C%EC%9D%B4%ED%86%A0%EC%B9%98-%EA%B8%B0%EB%B3%B8-%EC%9D%B5%ED%9E%88%EA%B8%B0",
+      "thumbnail": null,
+      "title": "[PyTorch] 파이토치 기본 익히기"
+    },
     "ca010783-034c-45e4-9551-5aecfa373dbe": {
       "body_source": "graphql",
       "categories": [],
