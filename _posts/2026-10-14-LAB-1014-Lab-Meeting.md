@@ -1,11 +1,11 @@
 ---
 title: "[LAB] 261014 Lab Meeting"
 date: 2026-10-14 14:04:26 +0900
-last_modified_at: 2026-12-14 13:43:35 +0900
+last_modified_at: 2026-12-23 09:11:59 +0900
 categories:
   - "Lab"
 thumbnail:
-  path: "/assets/img/velog/90d93412-0a57-40fc-87bc-f5806acf8f12/f84dd643657b299a82db47e1d762dc456272193059701e925e6717aec85c9a0d.png"
+  path: "/assets/img/velog/90d93412-0a57-40fc-87bc-f5806acf8f12/eef05e9a14e783971aa18b85d02829a58fa5157478337abb63c0b0889dd765b0.webp"
   alt: "[LAB] 261014 Lab Meeting"
 render_with_liquid: false
 ---

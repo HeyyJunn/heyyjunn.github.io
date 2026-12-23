@@ -1101,7 +1101,7 @@
       "categories": [
         "Deep Learning"
       ],
-      "content_hash": "sha256:2f205090ff1f4f1c48420a23afc86fd8f7726d7c3a48d081b2a8f53cdc41bf76",
+      "content_hash": "sha256:16aa60e2ed9720820a8be861da9a580ea551ae234956c30521eae3636edae117",
       "images": {
         "https://velog.velcdn.com/images/ilwha/post/bebd3807-6f29-463f-8568-b2cbb16191a7/image.png": {
           "content_type": "image/png",
@@ -1110,14 +1110,21 @@
           "size": 1634651
         }
       },
-      "metadata_hash": "sha256:c22e74ad7fbd6cfd45f4d9509ac99c86cda2a7454f372ba8987db07a421766fb",
+      "metadata_hash": "sha256:6d58858460e2c382fa988babf4aeda516d31184993abd4c6acc896572accf9c6",
       "post_path": "_posts/2026-10-29-DL-작은-MLP의-초기화에-따른-학습-결과-비교.md",
       "published_at": "2026-10-29T04:08:47.967Z",
-      "rendered_sha256": "sha256:bed18908ae7e5bcaae2eea9d5366776c1abbe771fbedfdccbd39fd4dc6ea6ccf",
+      "rendered_sha256": "sha256:d72dda4dec2515f431f527465c813421de3a69c920c8e0ed10e919562405e617",
       "source_slug": "DL-작은-MLP의-초기화에-따른-학습-결과-비교",
-      "source_updated_at": "2026-12-03T23:18:04.116Z",
+      "source_updated_at": "2026-12-23T00:14:38.040Z",
       "source_url": "https://velog.io/@ilwha/DL-%EC%9E%91%EC%9D%80-MLP%EC%9D%98-%EC%B4%88%EA%B8%B0%ED%99%94%EC%97%90-%EB%94%B0%EB%A5%B8-%ED%95%99%EC%8A%B5-%EA%B2%B0%EA%B3%BC-%EB%B9%84%EA%B5%90",
-      "thumbnail": null,
+      "thumbnail": {
+        "content_type": "image/webp",
+        "kind": "velog",
+        "path": "assets/img/velog/6b627159-d750-490a-9a8f-bc1b31c66fbb/d5d78d4c820bf6bc067e8c4c964e81418e095b7951bc1f54ef6d1cf588a2b745.webp",
+        "sha256": "sha256:f80d8cfb62c7ac5ff0dec39f172911b5ac7ff1e4e780328cd056194ffef6c51f",
+        "size": 309126,
+        "source_url": "https://velog.velcdn.com/images/ilwha/post/6162dc9c-8250-427d-af30-cd54ae21cb20/image.webp"
+      },
       "title": "[DL] Comparison of Training Results Across Different Initializations in a Small MLP"
     },
     "6b656f86-cbf6-4450-bb30-f548fc4d9348": {
@@ -1706,7 +1713,7 @@
       "categories": [
         "Lab"
       ],
-      "content_hash": "sha256:c4fdff082eec6814bdd5f3fb2b5ffcd8264617fad8cacfd2e2028da82c957978",
+      "content_hash": "sha256:5125dd8348fd3246713eab1997e4b2d30704f59e3573e135626f7dcc24b9d7fd",
       "images": {
         "https://velog.velcdn.com/images/ilwha/post/b66ab259-b143-42e2-92ad-5d002acda054/image.png": {
           "content_type": "image/png",
@@ -1715,20 +1722,20 @@
           "size": 252522
         }
       },
-      "metadata_hash": "sha256:e9e10d00465db50b11e90c18728a107a55c3017a06ca5f7281ba64b8b8dd176f",
+      "metadata_hash": "sha256:fc237273580adda6655aa895cedaa63bb2ea237b31d3af8febd961a1afe3a843",
       "post_path": "_posts/2026-10-14-LAB-1014-Lab-Meeting.md",
       "published_at": "2026-10-14T05:04:26.676Z",
-      "rendered_sha256": "sha256:29cc5a64164194d6133a681ed981514c6f1dc4beb5e13f85d0a48e92e1009221",
+      "rendered_sha256": "sha256:78a3dff8a99d5467162f456af39ff42c4909fece5eea42304610d97d7ff89bf8",
       "source_slug": "LAB-1014-Lab-Meeting",
-      "source_updated_at": "2026-12-14T04:43:35.003Z",
+      "source_updated_at": "2026-12-23T00:11:59.610Z",
       "source_url": "https://velog.io/@ilwha/LAB-1014-Lab-Meeting",
       "thumbnail": {
-        "content_type": "image/png",
+        "content_type": "image/webp",
         "kind": "velog",
-        "path": "assets/img/velog/90d93412-0a57-40fc-87bc-f5806acf8f12/f84dd643657b299a82db47e1d762dc456272193059701e925e6717aec85c9a0d.png",
-        "sha256": "sha256:376f88a28f3175133ad8873f5192c062b1ab092a51d678382b5453aa6571c440",
-        "size": 252522,
-        "source_url": "https://velog.velcdn.com/images/ilwha/post/336712eb-01f4-41e8-9ba4-d921add177f6/image.png"
+        "path": "assets/img/velog/90d93412-0a57-40fc-87bc-f5806acf8f12/eef05e9a14e783971aa18b85d02829a58fa5157478337abb63c0b0889dd765b0.webp",
+        "sha256": "sha256:5a84a516fe09d6b327351fa2ac784bee65fbd7a6458f3236bdd70bb416f24ecd",
+        "size": 310880,
+        "source_url": "https://velog.velcdn.com/images/ilwha/post/bf56f35e-b8bb-4107-9f2d-fd4c42feaa03/image.webp"
       },
       "title": "[LAB] 261014 Lab Meeting"
     },
@@ -2242,17 +2249,24 @@
       "categories": [
         "PyTorch & Hugging Face"
       ],
-      "content_hash": "sha256:68414d7e848b3db3c445188b515f90df02a8bd909d4116e7a999c54694cf53ad",
+      "content_hash": "sha256:161c5e0e5d5b656655ecef609876f31e5725086627e3d0cebdce20f900556624",
       "images": {},
-      "metadata_hash": "sha256:c936d255986e38657a4cdda5a24e75c5f107f2bb211f324a5f17568fdcfa8ddd",
+      "metadata_hash": "sha256:09d895a6d06189f57f3d54b65bcb486da038a778dab2eb1f5b8b5b016fcfa0ff",
       "post_path": "_posts/2026-12-22-PyTorch-파이토치-기본-익히기.md",
       "published_at": "2026-12-22T01:31:44.099Z",
-      "rendered_sha256": "sha256:f0f0ef78f4a27bc9639d6497a2bbf9afadcd58327c4be896093859e999f3a216",
+      "rendered_sha256": "sha256:cdb5b7672899bc13bd0b0654b9b074e1743f683b0539b9ee9f4a47708cef624d",
       "source_slug": "PyTorch-파이토치-기본-익히기",
-      "source_updated_at": "2026-12-22T01:31:44.099Z",
+      "source_updated_at": "2026-12-23T00:11:06.969Z",
       "source_url": "https://velog.io/@ilwha/PyTorch-%ED%8C%8C%EC%9D%B4%ED%86%A0%EC%B9%98-%EA%B8%B0%EB%B3%B8-%EC%9D%B5%ED%9E%88%EA%B8%B0",
-      "thumbnail": null,
-      "title": "[PyTorch] 파이토치 기본 익히기"
+      "thumbnail": {
+        "content_type": "image/webp",
+        "kind": "velog",
+        "path": "assets/img/velog/c4e79a68-77a3-40bb-aea6-ec6499ea2f76/dd815c42d2ec7c6e26f977461106f22e27b32b96b852f206ad050e6f252333ff.webp",
+        "sha256": "sha256:515ff5322e33a9a1a831aef56d43b4e086651b7820d36432033d79f00af2c809",
+        "size": 313456,
+        "source_url": "https://velog.velcdn.com/images/ilwha/post/0e02212d-322c-4116-b3f0-538bb1383fa1/image.webp"
+      },
+      "title": "[PyTorch] Learn the Basics"
     },
     "ca010783-034c-45e4-9551-5aecfa373dbe": {
       "body_source": "graphql",
