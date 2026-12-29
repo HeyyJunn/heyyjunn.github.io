@@ -2404,6 +2404,103 @@
       },
       "title": "[Spring] Spring Boot 기본 용어 정리"
     },
+    "dd28c99b-4522-4f92-b368-dbfc8f5e552f": {
+      "body_source": "graphql",
+      "categories": [
+        "Paper"
+      ],
+      "content_hash": "sha256:11a8119ed3708deca36637cb0461476f11a814b1dcbbb540a1fc2e91bb0e9f15",
+      "images": {
+        "https://velog.velcdn.com/images/ilwha/post/34491d13-c445-4839-8f60-8643130f59aa/image.jpg": {
+          "content_type": "image/jpeg",
+          "path": "assets/img/velog/dd28c99b-4522-4f92-b368-dbfc8f5e552f/9201bc44b9aa4bb6e936ab3ff83b0042252fa92b7859b666f482487bca78720c.jpg",
+          "sha256": "sha256:4fafe89bd0f2bb226234c05e947d2d0607bf85025dee73cbea7bed1e675f6f4f",
+          "size": 1804173
+        },
+        "https://velog.velcdn.com/images/ilwha/post/421454d2-8841-47a0-9320-27e4557400bd/image.jpg": {
+          "content_type": "image/jpeg",
+          "path": "assets/img/velog/dd28c99b-4522-4f92-b368-dbfc8f5e552f/bec6a78fd07dfc97011c63a6c082534dd1261a9490dd7303fafbd9b6c14bd74e.jpg",
+          "sha256": "sha256:be8b35889777d7e1cb127abb392d9cec670fb9e4e5d7c2b7addfe9b2fbcaec3d",
+          "size": 2101447
+        },
+        "https://velog.velcdn.com/images/ilwha/post/526117b2-0053-44eb-aa8b-f582c6ee35aa/image.jpg": {
+          "content_type": "image/jpeg",
+          "path": "assets/img/velog/dd28c99b-4522-4f92-b368-dbfc8f5e552f/28ef532a6aca50c3d92d9c6f114544cdbe77cce56e0dca8cb2260e4a946e7116.jpg",
+          "sha256": "sha256:26e4741210993458ec79f711ad7c337225dc9a292b815f51922c4de2665f51f8",
+          "size": 1483477
+        },
+        "https://velog.velcdn.com/images/ilwha/post/64de1e47-1ce8-4de9-9d07-c086d7fa44a4/image.jpg": {
+          "content_type": "image/jpeg",
+          "path": "assets/img/velog/dd28c99b-4522-4f92-b368-dbfc8f5e552f/1412a8c9fa9feac03160ef9c78f2c1ddd56a30761305465f15c337ca721ae9a8.jpg",
+          "sha256": "sha256:c580a49d052d0098194aa3fb543c43b2b3086bde6f6d452ef43a9cedf364a519",
+          "size": 2231631
+        },
+        "https://velog.velcdn.com/images/ilwha/post/732a1d61-5579-4d3d-8c1a-892a853b1946/image.jpg": {
+          "content_type": "image/jpeg",
+          "path": "assets/img/velog/dd28c99b-4522-4f92-b368-dbfc8f5e552f/1e386312f9977306a0a84e76f208944198d5641d7844141edb215f1190f680be.jpg",
+          "sha256": "sha256:d21ab812689c3aecea84c89731c9796dc83f124163c637508f01662838b99412",
+          "size": 2181078
+        },
+        "https://velog.velcdn.com/images/ilwha/post/80932c31-758f-404f-b0db-8bee52070240/image.jpg": {
+          "content_type": "image/jpeg",
+          "path": "assets/img/velog/dd28c99b-4522-4f92-b368-dbfc8f5e552f/e2ddf09b51f0dd9a93b53fb0ffcf15d3bbddec20dc1a8c040d572dc95a9c4d63.jpg",
+          "sha256": "sha256:8348c9da878a293a177e5ff056e1ad0754aacd61962df3b972967cf3ab4c8c35",
+          "size": 2122211
+        },
+        "https://velog.velcdn.com/images/ilwha/post/8b593258-335a-4219-abc4-026c9b58ce04/image.jpg": {
+          "content_type": "image/jpeg",
+          "path": "assets/img/velog/dd28c99b-4522-4f92-b368-dbfc8f5e552f/3039d5faacee4a8e2e785cd9c3caf938b06175d4543b8a3a9bf8d16a3ca33b9d.jpg",
+          "sha256": "sha256:e4648de281968b28cabfd209194bba9657a7033bbefeb83b64862ad0aac2df6b",
+          "size": 1662920
+        },
+        "https://velog.velcdn.com/images/ilwha/post/9e292ade-2d6d-4132-91b6-cc5ae6a21209/image.jpg": {
+          "content_type": "image/jpeg",
+          "path": "assets/img/velog/dd28c99b-4522-4f92-b368-dbfc8f5e552f/d5459772ac89bcbfeaac23ae5b6e578147736a2398bec09cd056fd2cd6a48268.jpg",
+          "sha256": "sha256:4c1995c5b59e6a1afec0d1071c845b31533c4f288935b9b00e8b91db68dfc036",
+          "size": 2332320
+        },
+        "https://velog.velcdn.com/images/ilwha/post/a6ed2a13-22e5-467b-a7c7-09171d389849/image.jpg": {
+          "content_type": "image/jpeg",
+          "path": "assets/img/velog/dd28c99b-4522-4f92-b368-dbfc8f5e552f/bc306f19bbd11391fb006a05fc08a69f9ca74c69234b901f54c6f229e72a0032.jpg",
+          "sha256": "sha256:143a81abe7e9fdbeafd1767902175fadb4f9968f1b6bd9d8da785f13b2df7297",
+          "size": 1668512
+        },
+        "https://velog.velcdn.com/images/ilwha/post/b3c1ebac-1e58-4a56-9fe8-34c974725b11/image.jpg": {
+          "content_type": "image/jpeg",
+          "path": "assets/img/velog/dd28c99b-4522-4f92-b368-dbfc8f5e552f/ef4bcb72caf8c6109236da9701f40b05bd3edd0587392b53716cf8c0489760ad.jpg",
+          "sha256": "sha256:6565cdef7ccb23c8123cd9bb1ece9d3f59aa872629643d8d890c194addd31a5d",
+          "size": 2107527
+        },
+        "https://velog.velcdn.com/images/ilwha/post/b6e60789-2879-4dd4-905a-bc0138d03798/image.jpg": {
+          "content_type": "image/jpeg",
+          "path": "assets/img/velog/dd28c99b-4522-4f92-b368-dbfc8f5e552f/0b80e6f84967fd9bff76bfd01fdb8be9668af6034ccdb0f672f4031a472a1385.jpg",
+          "sha256": "sha256:18fd63fdea00740d0830b9aca85b026c8be893081a128ee03374e94eb1305712",
+          "size": 2215704
+        },
+        "https://velog.velcdn.com/images/ilwha/post/c7f909b7-4796-4315-9c94-8df7fa26178e/image.jpg": {
+          "content_type": "image/jpeg",
+          "path": "assets/img/velog/dd28c99b-4522-4f92-b368-dbfc8f5e552f/83eb1a8ec9cf3beb35278909591fbf0e2952b01dae5b2c44854944e539878c85.jpg",
+          "sha256": "sha256:d41d31a773c69609f6e142f8a1a15f663c9367544b7037e4290e530fe27ed4f6",
+          "size": 1768215
+        }
+      },
+      "metadata_hash": "sha256:1316115d00900ccc453ea030067684fef49276d80fe9248e333619cdb0ca12a8",
+      "post_path": "_posts/2026-12-30-Paper-SAM-Segment-Anything.md",
+      "published_at": "2026-12-29T17:38:53.429Z",
+      "rendered_sha256": "sha256:5511b654352b794c3c5f36cd185b46642cf4a74da93991d6d5f91b396265c7ae",
+      "source_slug": "Paper-SAM-Segment-Anything",
+      "source_updated_at": "2026-12-29T17:38:53.429Z",
+      "source_url": "https://velog.io/@ilwha/Paper-SAM-Segment-Anything",
+      "thumbnail": {
+        "content_type": "image/webp",
+        "kind": "velog",
+        "path": "assets/img/velog/dd28c99b-4522-4f92-b368-dbfc8f5e552f/21033cd6d0c1825a4de328d8217b565e6e87cc75aaf0990a454172f87b675b4c.webp",
+        "sha256": "sha256:cc4de035dfbccc3b0d99d6ff315a3d440deda04e0d344ecaa8f7d766799228b8",
+        "size": 312174,
+        "source_url": "https://velog.velcdn.com/images/ilwha/post/fff34d12-6b4f-4288-8e5a-f9f8da9f626c/image.webp"
+      },
+      "title": "[Paper] SAM: Segment Anything"
+    },
     "dd6f0b3c-f494-4381-b6ff-8d0e42b1bf25": {
       "body_source": "graphql",
       "categories": [
