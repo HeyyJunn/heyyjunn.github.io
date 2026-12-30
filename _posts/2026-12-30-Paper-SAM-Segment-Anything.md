@@ -1,7 +1,7 @@
 ---
 title: "[Paper] SAM: Segment Anything"
 date: 2026-12-30 02:38:53 +0900
-last_modified_at: 2026-12-30 02:38:53 +0900
+last_modified_at: 2026-12-30 09:47:28 +0900
 categories:
   - "Paper"
 thumbnail:
@@ -10,29 +10,29 @@ thumbnail:
 math: true
 render_with_liquid: false
 ---
-![image](/assets/img/velog/dd28c99b-4522-4f92-b368-dbfc8f5e552f/3039d5faacee4a8e2e785cd9c3caf938b06175d4543b8a3a9bf8d16a3ca33b9d.jpg)
+![image](/assets/img/velog/dd28c99b-4522-4f92-b368-dbfc8f5e552f/698cfded1da9e8c029552443143ef83f4e3c8190973eaa83209c3f4eac48114c.webp)
 
-![image](/assets/img/velog/dd28c99b-4522-4f92-b368-dbfc8f5e552f/0b80e6f84967fd9bff76bfd01fdb8be9668af6034ccdb0f672f4031a472a1385.jpg)
+![image](/assets/img/velog/dd28c99b-4522-4f92-b368-dbfc8f5e552f/263afefd84712616f7a4f8abfc9be1e373531910a70769625da11b2014a5d692.webp)
 
-![image](/assets/img/velog/dd28c99b-4522-4f92-b368-dbfc8f5e552f/ef4bcb72caf8c6109236da9701f40b05bd3edd0587392b53716cf8c0489760ad.jpg)
+![image](/assets/img/velog/dd28c99b-4522-4f92-b368-dbfc8f5e552f/cbd680713c8b6d73bc254b30454513ef847054545f451c95f6eab21053d10ca8.webp)
 
-![image](/assets/img/velog/dd28c99b-4522-4f92-b368-dbfc8f5e552f/d5459772ac89bcbfeaac23ae5b6e578147736a2398bec09cd056fd2cd6a48268.jpg)
+![image](/assets/img/velog/dd28c99b-4522-4f92-b368-dbfc8f5e552f/4fdc25a8bf8e67d96fffa2177de3e20404d639c171750e1e8a1123634e20cd7d.webp)
 
-![image](/assets/img/velog/dd28c99b-4522-4f92-b368-dbfc8f5e552f/1412a8c9fa9feac03160ef9c78f2c1ddd56a30761305465f15c337ca721ae9a8.jpg)
+![image](/assets/img/velog/dd28c99b-4522-4f92-b368-dbfc8f5e552f/51835dc46d3851f5b306a03c7298bd1e3aeb0eb0a71f9eba0dc1a6d49d0dc4ce.webp)
 
-![image](/assets/img/velog/dd28c99b-4522-4f92-b368-dbfc8f5e552f/83eb1a8ec9cf3beb35278909591fbf0e2952b01dae5b2c44854944e539878c85.jpg)
+![image](/assets/img/velog/dd28c99b-4522-4f92-b368-dbfc8f5e552f/faac263975483f72604677684d6129c4a346924bf3364070309660aecd602ebf.webp)
 
-![image](/assets/img/velog/dd28c99b-4522-4f92-b368-dbfc8f5e552f/1e386312f9977306a0a84e76f208944198d5641d7844141edb215f1190f680be.jpg)
+![image](/assets/img/velog/dd28c99b-4522-4f92-b368-dbfc8f5e552f/ce0f954fb4e1ee45a58c7d2276a7927837736be0a5753c81a4d3581356adae8f.webp)
 
-![image](/assets/img/velog/dd28c99b-4522-4f92-b368-dbfc8f5e552f/bc306f19bbd11391fb006a05fc08a69f9ca74c69234b901f54c6f229e72a0032.jpg)
+![image](/assets/img/velog/dd28c99b-4522-4f92-b368-dbfc8f5e552f/04499c3e47be062fee4d8bc5bbab9e66a789f00575ce8e505e1cdbc4726c2288.webp)
 
-![image](/assets/img/velog/dd28c99b-4522-4f92-b368-dbfc8f5e552f/e2ddf09b51f0dd9a93b53fb0ffcf15d3bbddec20dc1a8c040d572dc95a9c4d63.jpg)
+![image](/assets/img/velog/dd28c99b-4522-4f92-b368-dbfc8f5e552f/5efeacc9a81da5799b68d35c406e6fd624d63beb2519590dc5a079f3d2e3ae32.webp)
 
-![image](/assets/img/velog/dd28c99b-4522-4f92-b368-dbfc8f5e552f/bec6a78fd07dfc97011c63a6c082534dd1261a9490dd7303fafbd9b6c14bd74e.jpg)
+![image](/assets/img/velog/dd28c99b-4522-4f92-b368-dbfc8f5e552f/9abedc499a179a22b31c93dfd85610c3747455156b5ac4997d12c7115d6af510.webp)
 
-![image](/assets/img/velog/dd28c99b-4522-4f92-b368-dbfc8f5e552f/9201bc44b9aa4bb6e936ab3ff83b0042252fa92b7859b666f482487bca78720c.jpg)
+![image](/assets/img/velog/dd28c99b-4522-4f92-b368-dbfc8f5e552f/cefdbb91ece88ca984538d3b96df3c17050fc731a92a5d4616b402d87aa650d1.webp)
 
-![image](/assets/img/velog/dd28c99b-4522-4f92-b368-dbfc8f5e552f/28ef532a6aca50c3d92d9c6f114544cdbe77cce56e0dca8cb2260e4a946e7116.jpg)
+![image](/assets/img/velog/dd28c99b-4522-4f92-b368-dbfc8f5e552f/de7292f251400ae1f385e5dcb7bd91b9bbfe492a5588d98dfa2dbd4a8ebd7323.webp)
 
 # (Background) Image Segmentation
 Object Detection에서는 Bounding Box로 물체의 위치를 나타냄. Image Segmentation에서는 물체에 해당하는 pixel을 구분하여 **Mask**로 나타냄.
@@ -107,7 +107,7 @@ SAM의 경우 Promptable Segmentation을 학습한 뒤, 추론 시 입력할 Pro
 
 # 3. Segment Anything Model
 ## Architecture
-![image](/assets/img/velog/dd28c99b-4522-4f92-b368-dbfc8f5e552f/28ef532a6aca50c3d92d9c6f114544cdbe77cce56e0dca8cb2260e4a946e7116.jpg)
+![image](/assets/img/velog/dd28c99b-4522-4f92-b368-dbfc8f5e552f/698cfded1da9e8c029552443143ef83f4e3c8190973eaa83209c3f4eac48114c.webp)
 
 (세부 Architecture 및 Two-Way Transformer 연산 과정은 필기로 대체함.)
 

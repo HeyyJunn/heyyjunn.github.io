@@ -2409,87 +2409,87 @@
       "categories": [
         "Paper"
       ],
-      "content_hash": "sha256:11a8119ed3708deca36637cb0461476f11a814b1dcbbb540a1fc2e91bb0e9f15",
+      "content_hash": "sha256:d5eff3dd499828f90bcc034c219a9dc02d786907d9d092c311e8672355f7d976",
       "images": {
-        "https://velog.velcdn.com/images/ilwha/post/34491d13-c445-4839-8f60-8643130f59aa/image.jpg": {
-          "content_type": "image/jpeg",
-          "path": "assets/img/velog/dd28c99b-4522-4f92-b368-dbfc8f5e552f/9201bc44b9aa4bb6e936ab3ff83b0042252fa92b7859b666f482487bca78720c.jpg",
-          "sha256": "sha256:4fafe89bd0f2bb226234c05e947d2d0607bf85025dee73cbea7bed1e675f6f4f",
-          "size": 1804173
+        "https://velog.velcdn.com/images/ilwha/post/01503f4a-050a-44e6-a2d7-290aa802ee35/image.webp": {
+          "content_type": "image/webp",
+          "path": "assets/img/velog/dd28c99b-4522-4f92-b368-dbfc8f5e552f/263afefd84712616f7a4f8abfc9be1e373531910a70769625da11b2014a5d692.webp",
+          "sha256": "sha256:ab7885fb498516fdf59843b01571a2524e3b9a5fe24168f909df340f81bcf824",
+          "size": 1053176
         },
-        "https://velog.velcdn.com/images/ilwha/post/421454d2-8841-47a0-9320-27e4557400bd/image.jpg": {
-          "content_type": "image/jpeg",
-          "path": "assets/img/velog/dd28c99b-4522-4f92-b368-dbfc8f5e552f/bec6a78fd07dfc97011c63a6c082534dd1261a9490dd7303fafbd9b6c14bd74e.jpg",
-          "sha256": "sha256:be8b35889777d7e1cb127abb392d9cec670fb9e4e5d7c2b7addfe9b2fbcaec3d",
-          "size": 2101447
+        "https://velog.velcdn.com/images/ilwha/post/054ffc8a-ce02-4a76-a3bf-cc1ac6fe8a1d/image.webp": {
+          "content_type": "image/webp",
+          "path": "assets/img/velog/dd28c99b-4522-4f92-b368-dbfc8f5e552f/cbd680713c8b6d73bc254b30454513ef847054545f451c95f6eab21053d10ca8.webp",
+          "sha256": "sha256:12e43ea27af0accadeeb8d6afdb0d04376ac9fa00e0cd2f77f6e421f59f7c26e",
+          "size": 1446046
         },
-        "https://velog.velcdn.com/images/ilwha/post/526117b2-0053-44eb-aa8b-f582c6ee35aa/image.jpg": {
-          "content_type": "image/jpeg",
-          "path": "assets/img/velog/dd28c99b-4522-4f92-b368-dbfc8f5e552f/28ef532a6aca50c3d92d9c6f114544cdbe77cce56e0dca8cb2260e4a946e7116.jpg",
-          "sha256": "sha256:26e4741210993458ec79f711ad7c337225dc9a292b815f51922c4de2665f51f8",
-          "size": 1483477
+        "https://velog.velcdn.com/images/ilwha/post/26318460-f7cd-4706-9191-4c674cf5b34b/image.webp": {
+          "content_type": "image/webp",
+          "path": "assets/img/velog/dd28c99b-4522-4f92-b368-dbfc8f5e552f/51835dc46d3851f5b306a03c7298bd1e3aeb0eb0a71f9eba0dc1a6d49d0dc4ce.webp",
+          "sha256": "sha256:fca223869f44a5e2ef80975835b7f6b3c31c089a87973bb8186e1cfca1cf5514",
+          "size": 1547788
         },
-        "https://velog.velcdn.com/images/ilwha/post/64de1e47-1ce8-4de9-9d07-c086d7fa44a4/image.jpg": {
-          "content_type": "image/jpeg",
-          "path": "assets/img/velog/dd28c99b-4522-4f92-b368-dbfc8f5e552f/1412a8c9fa9feac03160ef9c78f2c1ddd56a30761305465f15c337ca721ae9a8.jpg",
-          "sha256": "sha256:c580a49d052d0098194aa3fb543c43b2b3086bde6f6d452ef43a9cedf364a519",
-          "size": 2231631
+        "https://velog.velcdn.com/images/ilwha/post/310e387e-8aa3-44a7-8a34-8df3bbf48682/image.webp": {
+          "content_type": "image/webp",
+          "path": "assets/img/velog/dd28c99b-4522-4f92-b368-dbfc8f5e552f/de7292f251400ae1f385e5dcb7bd91b9bbfe492a5588d98dfa2dbd4a8ebd7323.webp",
+          "sha256": "sha256:07540ddfe25e5a5e93d10d9b69e2d575c329e7a28893a4a0d6aefcf83535fa83",
+          "size": 1116032
         },
-        "https://velog.velcdn.com/images/ilwha/post/732a1d61-5579-4d3d-8c1a-892a853b1946/image.jpg": {
-          "content_type": "image/jpeg",
-          "path": "assets/img/velog/dd28c99b-4522-4f92-b368-dbfc8f5e552f/1e386312f9977306a0a84e76f208944198d5641d7844141edb215f1190f680be.jpg",
-          "sha256": "sha256:d21ab812689c3aecea84c89731c9796dc83f124163c637508f01662838b99412",
-          "size": 2181078
+        "https://velog.velcdn.com/images/ilwha/post/330131b5-a1de-460e-8649-814c1614bad5/image.webp": {
+          "content_type": "image/webp",
+          "path": "assets/img/velog/dd28c99b-4522-4f92-b368-dbfc8f5e552f/ce0f954fb4e1ee45a58c7d2276a7927837736be0a5753c81a4d3581356adae8f.webp",
+          "sha256": "sha256:99f30399b0a73a370eefb47e7188543585ae81632c27a96891ec960c498fb9d4",
+          "size": 1098126
         },
-        "https://velog.velcdn.com/images/ilwha/post/80932c31-758f-404f-b0db-8bee52070240/image.jpg": {
-          "content_type": "image/jpeg",
-          "path": "assets/img/velog/dd28c99b-4522-4f92-b368-dbfc8f5e552f/e2ddf09b51f0dd9a93b53fb0ffcf15d3bbddec20dc1a8c040d572dc95a9c4d63.jpg",
-          "sha256": "sha256:8348c9da878a293a177e5ff056e1ad0754aacd61962df3b972967cf3ab4c8c35",
-          "size": 2122211
+        "https://velog.velcdn.com/images/ilwha/post/3f9f2ec6-fd4e-45b4-85c0-6b7e7c5d8aaa/image.webp": {
+          "content_type": "image/webp",
+          "path": "assets/img/velog/dd28c99b-4522-4f92-b368-dbfc8f5e552f/04499c3e47be062fee4d8bc5bbab9e66a789f00575ce8e505e1cdbc4726c2288.webp",
+          "sha256": "sha256:959f2944a574fde51aa51dcd6ab99735421a01a2f38ae53d4348a91c48aa552c",
+          "size": 1417262
         },
-        "https://velog.velcdn.com/images/ilwha/post/8b593258-335a-4219-abc4-026c9b58ce04/image.jpg": {
-          "content_type": "image/jpeg",
-          "path": "assets/img/velog/dd28c99b-4522-4f92-b368-dbfc8f5e552f/3039d5faacee4a8e2e785cd9c3caf938b06175d4543b8a3a9bf8d16a3ca33b9d.jpg",
-          "sha256": "sha256:e4648de281968b28cabfd209194bba9657a7033bbefeb83b64862ad0aac2df6b",
-          "size": 1662920
+        "https://velog.velcdn.com/images/ilwha/post/72a4001c-a975-485d-bef8-cde7e3c8d4d6/image.webp": {
+          "content_type": "image/webp",
+          "path": "assets/img/velog/dd28c99b-4522-4f92-b368-dbfc8f5e552f/698cfded1da9e8c029552443143ef83f4e3c8190973eaa83209c3f4eac48114c.webp",
+          "sha256": "sha256:52631a513817d96ce76580aec4e39bbb6c38229b8ff41f1bf275e38f771cce49",
+          "size": 946754
         },
-        "https://velog.velcdn.com/images/ilwha/post/9e292ade-2d6d-4132-91b6-cc5ae6a21209/image.jpg": {
-          "content_type": "image/jpeg",
-          "path": "assets/img/velog/dd28c99b-4522-4f92-b368-dbfc8f5e552f/d5459772ac89bcbfeaac23ae5b6e578147736a2398bec09cd056fd2cd6a48268.jpg",
-          "sha256": "sha256:4c1995c5b59e6a1afec0d1071c845b31533c4f288935b9b00e8b91db68dfc036",
-          "size": 2332320
+        "https://velog.velcdn.com/images/ilwha/post/7f076d18-b057-4c5a-9a34-70828ee2d0b1/image.webp": {
+          "content_type": "image/webp",
+          "path": "assets/img/velog/dd28c99b-4522-4f92-b368-dbfc8f5e552f/cefdbb91ece88ca984538d3b96df3c17050fc731a92a5d4616b402d87aa650d1.webp",
+          "sha256": "sha256:78bd858ac781f0e4a7d460dd32e3b47e50ad8d53a65963e21c64548e480daac0",
+          "size": 1429922
         },
-        "https://velog.velcdn.com/images/ilwha/post/a6ed2a13-22e5-467b-a7c7-09171d389849/image.jpg": {
-          "content_type": "image/jpeg",
-          "path": "assets/img/velog/dd28c99b-4522-4f92-b368-dbfc8f5e552f/bc306f19bbd11391fb006a05fc08a69f9ca74c69234b901f54c6f229e72a0032.jpg",
-          "sha256": "sha256:143a81abe7e9fdbeafd1767902175fadb4f9968f1b6bd9d8da785f13b2df7297",
-          "size": 1668512
+        "https://velog.velcdn.com/images/ilwha/post/8ae32dce-142e-4256-a719-dfdf1fdb85b7/image.webp": {
+          "content_type": "image/webp",
+          "path": "assets/img/velog/dd28c99b-4522-4f92-b368-dbfc8f5e552f/9abedc499a179a22b31c93dfd85610c3747455156b5ac4997d12c7115d6af510.webp",
+          "sha256": "sha256:62974b4da70aa8ef4211d9d9fbefd251c35d24368648198df65a558ea7db1b59",
+          "size": 1412432
         },
-        "https://velog.velcdn.com/images/ilwha/post/b3c1ebac-1e58-4a56-9fe8-34c974725b11/image.jpg": {
-          "content_type": "image/jpeg",
-          "path": "assets/img/velog/dd28c99b-4522-4f92-b368-dbfc8f5e552f/ef4bcb72caf8c6109236da9701f40b05bd3edd0587392b53716cf8c0489760ad.jpg",
-          "sha256": "sha256:6565cdef7ccb23c8123cd9bb1ece9d3f59aa872629643d8d890c194addd31a5d",
-          "size": 2107527
+        "https://velog.velcdn.com/images/ilwha/post/a083a6ba-bfcf-4189-b917-0962ad6e2f99/image.webp": {
+          "content_type": "image/webp",
+          "path": "assets/img/velog/dd28c99b-4522-4f92-b368-dbfc8f5e552f/4fdc25a8bf8e67d96fffa2177de3e20404d639c171750e1e8a1123634e20cd7d.webp",
+          "sha256": "sha256:612ce8a4a9194bc8bd978105dfe01f34261cfbbf86b5df02d6889f71b7b71085",
+          "size": 1459738
         },
-        "https://velog.velcdn.com/images/ilwha/post/b6e60789-2879-4dd4-905a-bc0138d03798/image.jpg": {
-          "content_type": "image/jpeg",
-          "path": "assets/img/velog/dd28c99b-4522-4f92-b368-dbfc8f5e552f/0b80e6f84967fd9bff76bfd01fdb8be9668af6034ccdb0f672f4031a472a1385.jpg",
-          "sha256": "sha256:18fd63fdea00740d0830b9aca85b026c8be893081a128ee03374e94eb1305712",
-          "size": 2215704
+        "https://velog.velcdn.com/images/ilwha/post/d7459d40-476c-4ca9-867e-37c4322a8587/image.webp": {
+          "content_type": "image/webp",
+          "path": "assets/img/velog/dd28c99b-4522-4f92-b368-dbfc8f5e552f/5efeacc9a81da5799b68d35c406e6fd624d63beb2519590dc5a079f3d2e3ae32.webp",
+          "sha256": "sha256:ef60df7a6d28fede976d583d0be70107ed9b39851d3ff1650d3dea82e1897208",
+          "size": 1115758
         },
-        "https://velog.velcdn.com/images/ilwha/post/c7f909b7-4796-4315-9c94-8df7fa26178e/image.jpg": {
-          "content_type": "image/jpeg",
-          "path": "assets/img/velog/dd28c99b-4522-4f92-b368-dbfc8f5e552f/83eb1a8ec9cf3beb35278909591fbf0e2952b01dae5b2c44854944e539878c85.jpg",
-          "sha256": "sha256:d41d31a773c69609f6e142f8a1a15f663c9367544b7037e4290e530fe27ed4f6",
-          "size": 1768215
+        "https://velog.velcdn.com/images/ilwha/post/f596fa5a-37b5-41f8-b1b5-70a8863c9a10/image.webp": {
+          "content_type": "image/webp",
+          "path": "assets/img/velog/dd28c99b-4522-4f92-b368-dbfc8f5e552f/faac263975483f72604677684d6129c4a346924bf3364070309660aecd602ebf.webp",
+          "sha256": "sha256:1fab931fae150bef339843a22a0b5c885e0b7debb9ae3ff4a8a8631173fc7209",
+          "size": 1456750
         }
       },
-      "metadata_hash": "sha256:1316115d00900ccc453ea030067684fef49276d80fe9248e333619cdb0ca12a8",
+      "metadata_hash": "sha256:4ac8193d9739fe6cd1eff3e59f8cb7aa068330fd90caae77e751609c46755b88",
       "post_path": "_posts/2026-12-30-Paper-SAM-Segment-Anything.md",
       "published_at": "2026-12-29T17:38:53.429Z",
-      "rendered_sha256": "sha256:5511b654352b794c3c5f36cd185b46642cf4a74da93991d6d5f91b396265c7ae",
+      "rendered_sha256": "sha256:1b655bc08ed12923c985c0113f1726fc485e329c42051d2457e2971d8d3ac885",
       "source_slug": "Paper-SAM-Segment-Anything",
-      "source_updated_at": "2026-12-29T17:38:53.429Z",
+      "source_updated_at": "2026-12-30T00:47:28.510Z",
       "source_url": "https://velog.io/@ilwha/Paper-SAM-Segment-Anything",
       "thumbnail": {
         "content_type": "image/webp",
