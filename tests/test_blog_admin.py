@@ -167,6 +167,29 @@ class WebTests(AdminFixture):
             self.assertEqual(response.status_code, 200)
             self.assertIn("블로그 관리".encode(), response.data)
 
+    def test_dashboard_offers_remote_first_and_local_fallback(self):
+        html = self.client.get("/").get_data(as_text=True)
+        self.assertLess(html.index('data-task="remote-sync"'), html.index('data-task="sync"'))
+        self.assertIn('href="/sync#local"', html)
+        self.assertEqual(self.client.get("/api/health").data, b"githubio")
+
+    def test_rejects_foreign_origins_and_hosts(self):
+        response = self.client.post("/api/tasks/test", headers={"Origin": "https://example.com"})
+        self.assertEqual(response.status_code, 403)
+        self.assertEqual(self.client.get("/", headers={"Host": "example.com"}).status_code, 403)
+
+    def test_active_schedule_can_have_a_failed_run(self):
+        def output(value):
+            return subprocess.CompletedProcess([], 0, stdout=value)
+
+        runs = [{"number": 512, "conclusion": "failure"}]
+        with patch("blog_admin.service.shutil.which", return_value="gh"), patch(
+            "blog_admin.service._run", side_effect=[output(""), output("active"), output(json.dumps(runs))]
+        ):
+            result = self.client.get("/api/deployment").get_json()["data"]
+        self.assertTrue(result["automatic"])
+        self.assertEqual(result["recent"], runs[0])
+
     def test_post_list_status_is_korean(self) -> None:
         payload = self.client.get("/api/status").get_json()["data"]
         self.assertEqual(len(payload["posts"]), 3)
@@ -255,8 +278,8 @@ class WebTests(AdminFixture):
         self.assertFalse(payload["data"]["github"]["available"])
         self.assertTrue(payload["data"]["github"]["automatic"])
         javascript = (ROOT / "scripts/blog_admin/static/admin.js").read_text(encoding="utf-8")
-        self.assertIn("s.github||", javascript)
-        self.assertIn("s.git||", javascript)
+        self.assertRegex(javascript, r"s\.github\s*\|\|")
+        self.assertRegex(javascript, r"s\.git\s*\|\|")
 
     def test_valid_thumbnail_upload_ignores_filename_and_remove_is_atomic(self) -> None:
         response = self.client.post(
@@ -331,7 +354,7 @@ class WebTests(AdminFixture):
         self.assertEqual(response.status_code, 400)
         javascript = (ROOT / "scripts/blog_admin/static/admin.js").read_text(encoding="utf-8")
         self.assertIn("Velog 미리보기가 항상 우선 사용됩니다", javascript)
-        self.assertIn("p.thumbnail_source==='velog'", javascript)
+        self.assertRegex(javascript, r"p\.thumbnail_source\s*===\s*'velog'")
 
     def test_planned_thumbnail_removal_does_not_show_stale_deploy_path(self) -> None:
         outcome = SyncOutcome(
@@ -444,6 +467,16 @@ class GitSafetyTests(unittest.TestCase):
         self.assertIn(".velog-sync/config.yml", status["managed_changes"])
         self.assertIn("notes.txt", status["unrelated_changes"])
         self.assertFalse(status["can_publish"])
+
+    def test_publish_korean_filename_with_git_quoting_enabled(self):
+        run_git(self.root, "config", "core.quotePath", "true")
+        post = self.root / "_posts/2026-12-22-파이토치-기본.md"
+        post.parent.mkdir(exist_ok=True)
+        post.write_text("테스트", encoding="utf-8")
+        self.assertIn(str(post.relative_to(self.root)), self.service.git_status()["managed_changes"])
+        with patch.object(self.service, "check", return_value=CommandResult(True, "ok", "검사 통과")):
+            result = self.service.publish()
+        self.assertTrue(result.ok, result.output)
 
     def test_publish_uses_allowlist_and_never_git_add_dot(self) -> None:
         config_path = self.root / ".velog-sync/config.yml"

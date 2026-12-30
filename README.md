@@ -103,7 +103,22 @@ the Actions schedule when automatic synchronization stops.
 
 ## 블로그 관리
 
-가장 쉬운 관리 방법은 프로젝트 루트에서 다음 명령을 실행하는 것입니다.
+이 Mac에서는 터미널 어느 폴더에서든 `githubio`를 입력합니다. 브라우저가 열리면
+터미널을 켜 두세요. 같은 명령을 다시 실행하면 기존 서버를 열고,
+처음 실행한 터미널에서 Ctrl+C를 누르면 서버가 종료됩니다.
+
+- **기본 배포**는 GitHub Actions 예약 실행이 담당합니다. 변경이 있을 때만 검사와 배포를 진행합니다. 대시보드의 **지금 실행**은 수동 요청입니다.
+- **로컬 동기화**가 필요하면 **동기화 · 배포**에서 최신 상태를 가져온 뒤 **로컬에 저장**을 누릅니다. 변경 파일을 검토하고 **GitHub에 반영하기**를 누르면 검사를 거쳐 main에 푸시하고 Pages 배포가 시작됩니다.
+- `githubio`는 개발 중인 파일을 보호하기 위해 `~/.local/share/githubio/main`에 별도 저장소를 만듭니다. 같은 폴더에서 작업하려면 `githubio check`, `githubio dry-run` 등으로 실행하세요.
+
+다른 Mac에서는 저장소 루트에서 다음과 같이 명령을 등록합니다. `~/.local/bin`이 PATH에 있어야 합니다.
+
+```sh
+mkdir -p "$HOME/.local/bin"
+ln -s "$PWD/tools/githubio" "$HOME/.local/bin/githubio"
+```
+
+개발 폴더 자체를 관리하려면 기존 서버를 종료하고 프로젝트 루트에서 실행합니다.
 
 ```sh
 ./blog ui

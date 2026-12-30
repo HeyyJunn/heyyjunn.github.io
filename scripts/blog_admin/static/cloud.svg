@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220" fill="none">
+ <defs>
+  <linearGradient id="glass" x2=".8" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#9fceff"/></linearGradient>
+  <linearGradient id="edge"><stop stop-color="#72aaff"/><stop offset=".5" stop-color="#4185f8"/><stop offset="1" stop-color="#afeaff"/></linearGradient>
+  <path id="plate" d="M84 131Q74 126 84 121L170 81Q180 76 190 81L276 121Q286 126 276 131L190 171Q180 176 170 171Z"/>
+  <path id="cloud" d="M143 124a27 27 0 0 1-3-54 41 41 0 0 1 80-1 28 28 0 0 1-1 55Z"/>
+ </defs>
+ <g stroke="#a4d7ff" opacity=".45"><path d="M0 79 83 118M360 72 274 114M0 196 89 155M360 193 273 152" stroke-dasharray="3 5"/><use href="#plate" y="34"/></g>
+ <g fill="#8ae4ff"><circle cx="43" cy="99" r="3"/><circle cx="305" cy="99" r="3"/><circle cx="66" cy="166" r="3"/><circle cx="300" cy="163" r="3"/></g>
+ <use href="#plate" y="20" fill="#386ded" stroke="#92cbff"/><use href="#plate" y="10" fill="url(#edge)" stroke="#ace3ff"/><use href="#plate" fill="#689afa" stroke="#dcfaff"/>
+ <use href="#plate" transform="translate(36 25) scale(.8)" stroke="#b8eaff" opacity=".65"/>
+ <use href="#cloud" x="7" y="8" fill="url(#edge)"/><use href="#cloud" fill="url(#glass)" stroke="white" stroke-width="2"/>
+ <path d="M180 106V67m-16 16 16-16 16 16" stroke="#366fec" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M82 46v16m-8-8h16m182-22v22m-11-11h22m-5 30v8m-4-4h8" stroke="#cffaff" stroke-width="2" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,56 @@
+<link rel="stylesheet" href="{{ url_for('static', filename='about.css') }}">
+<main id="about-app" data-view="split" data-mobile="edit">
+  <div class="about-heading">
+    <div><h1>About 관리</h1><p>GitHub 프로필과 블로그 About을 통합 관리합니다.</p></div>
+    <div class="actions">
+      <button id="reload"><span data-icon="sync"></span>새로고침</button>
+      <button id="compare">변경사항 비교</button>
+      <button id="save">임시 저장</button>
+      <button id="deploy" class="primary" disabled>동기화 및 배포</button>
+    </div>
+  </div>
+  <div class="about-line">
+    <span id="status" role="status">불러오는 중</span><span id="last">마지막 동기화 기록 없음</span>
+    <button id="versions">버전 · 기록</button><span id="pages"></span>
+    <div class="view-actions"><button data-view="edit">편집</button><button data-view="split">분할</button><button data-view="preview">미리보기</button></div>
+    <button id="scroll" title="스크롤 동기화" aria-pressed="true">↕ 스크롤 연동</button>
+    <button id="full" title="전체 화면" aria-label="전체 화면">⛶</button>
+  </div>
+  <div id="message" role="status" hidden></div>
+  <div id="recovery" hidden>이 Mac에 편집하던 임시 저장본이 있습니다. <button id="restore">복구</button><button id="draft-diff">원격과 비교</button><button id="dismiss">원격 사용</button></div>
+  <div class="workspace">
+    <section id="edit-pane">
+      <div class="pane-head"><b>README.md</b><span id="dirty"></span><button id="search" title="검색 및 치환 (⌘ F)">검색 · 치환</button></div>
+      <div id="toolbar"><div id="tools"></div><button id="more" aria-label="도구 더보기">•••</button><div id="extra" hidden></div></div>
+      <div id="editor"></div>
+      <div class="pane-foot"><span id="cursor"></span><span id="length"></span><span id="saved"></span></div>
+    </section>
+    <div id="divider" role="separator" tabindex="0" aria-orientation="vertical" aria-label="분할 너비 조절" title="드래그로 너비 조절 · 두 번 클릭으로 초기화"></div>
+    <section id="preview-pane">
+      <div class="pane-head">
+        <button data-tab="profile" aria-pressed="true">GitHub README</button>
+        <button data-tab="blog">Blog About</button>
+        <button id="width" title="프로필 폭과 패널 폭 전환">패널 폭</button>
+        <button id="dark" title="라이트 · 다크 모드" aria-label="다크 모드">☾</button>
+      </div>
+      <div id="preview"></div>
+      <div id="image-note" hidden></div>
+      <div class="pane-foot"><span id="render-label"></span><button id="verify">GitHub 렌더링 확인</button></div>
+    </section>
+  </div>
+  <dialog id="review">
+    <div class="dialog-head"><h2 id="review-title"></h2><button class="close" aria-label="닫기">×</button></div>
+    <div id="conflict" hidden><strong>변경된 원본을 확인하고 적용 기준을 선택하세요.</strong>
+      <div><button data-use="profile">GitHub README 기준</button><button data-use="blog">Blog About 기준</button><button data-use="local">현재 에디터 기준</button><button data-use="merge">직접 병합</button></div>
+      <textarea id="merge" hidden aria-label="직접 병합할 Markdown"></textarea>
+    </div>
+    <div class="diff-controls"><select id="pair" aria-label="비교 대상"></select><select id="layout" aria-label="비교 방식"><option value="split">나란히</option><option value="unified">한 화면</option></select><strong id="delta"></strong></div>
+    <div id="diff"></div>
+    <div id="commit-fields" hidden>
+      <label>GitHub Profile<input id="msg-profile"></label><label>Blog About<input id="msg-blog"></label>
+      <div id="changes"></div>
+    </div>
+    <div class="dialog-actions"><button id="cancel">취소</button><button id="accept" class="primary">확인</button></div>
+  </dialog>
+  <dialog id="history-about"><div class="dialog-head"><h2>버전 · 작업 기록</h2><button class="close" aria-label="닫기">×</button></div><div id="log"></div></dialog>
+</main>

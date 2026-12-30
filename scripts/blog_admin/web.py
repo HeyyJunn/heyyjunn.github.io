@@ -7,6 +7,7 @@ from typing import Any, Callable
 
 from flask import Flask, jsonify, render_template, request, send_file
 
+from .about import create_blueprint
 from .service import BlogService, CommandResult, UserInputError
 from velog_sync.models import VelogSyncError
 
@@ -88,6 +89,21 @@ def create_app(service: BlogService, runner: TaskRunner | None = None) -> Flask:
     tasks = runner or TaskRunner()
     app.config.update(JSON_AS_ASCII=False, BLOG_SERVICE=service, TASK_RUNNER=tasks)
     app.config["MAX_CONTENT_LENGTH"] = service.config().images.max_bytes + 1024 * 1024
+
+    @app.before_request
+    def local_only():
+        if request.host.split(":")[0] not in {"127.0.0.1", "localhost"}:
+            return "Forbidden", 403
+        if request.method not in {"GET", "HEAD"} and request.headers.get("Origin", request.host_url.rstrip("/")) != request.host_url.rstrip("/"):
+            return "Forbidden", 403
+
+    @app.get("/api/health")
+    def health():
+        return "githubio"
+
+    @app.get("/api/deployment")
+    def deployment():
+        return jsonify(ok=True, data=service.github_status())
 
     @app.get("/")
     @app.get("/posts")
@@ -302,6 +318,7 @@ def create_app(service: BlogService, runner: TaskRunner | None = None) -> Flask:
     def api_task_history():
         return jsonify({"ok": True, "data": tasks.history()})
 
+    app.register_blueprint(create_blueprint(service, tasks))
     return app
 
 

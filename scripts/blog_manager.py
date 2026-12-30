@@ -2,6 +2,8 @@
 from __future__ import annotations
 
 import argparse
+import os
+import urllib.request
 import sys
 import threading
 import webbrowser
@@ -132,12 +134,19 @@ def main(argv: list[str] | None = None, service: BlogService | None = None) -> i
     if args.command in {None, "help"}:
         parser.print_help()
         return 0
-    service = service or BlogService(ROOT)
+    service = service or BlogService(Path(os.environ.get("GITHUBIO_WORKSPACE", ROOT)))
     try:
         if args.command == "ui":
             from blog_admin.web import create_app
 
             url = "http://127.0.0.1:8765"
+            try:
+                with urllib.request.urlopen(url + "/api/health", timeout=1) as response:
+                    if response.read(128) == b"githubio" and not args.no_browser:
+                        webbrowser.open(url)
+                        return 0
+            except OSError:
+                pass
             print("블로그 관리 페이지를 실행했습니다.")
             print(url)
             print("종료하려면 Ctrl+C를 누르세요.")

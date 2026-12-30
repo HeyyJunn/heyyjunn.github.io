@@ -1,0 +1,12 @@
+#!/bin/bash
+set -euo pipefail
+source_file="${BASH_SOURCE[0]}"
+if [[ -L "$source_file" ]]; then source_file="$(readlink "$source_file")"; fi
+root="$(cd "$(dirname "$source_file")/.." && pwd)"
+export GITHUBIO_WORKSPACE="$HOME/.local/share/githubio/main"
+if [[ ! -d "$GITHUBIO_WORKSPACE/.git" ]]; then
+  mkdir -p "$(dirname "$GITHUBIO_WORKSPACE")"
+  git clone --single-branch --branch main "$(git -C "$root" remote get-url origin)" "$GITHUBIO_WORKSPACE"
+fi
+if [[ $# == 0 ]]; then set -- ui; fi
+exec "$root/blog" "$@"

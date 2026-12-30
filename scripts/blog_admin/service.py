@@ -9,6 +9,8 @@ import sys
 import tempfile
 import threading
 import uuid
+import time
+from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass
 from datetime import datetime
 from pathlib import Path
@@ -60,14 +62,15 @@ def _is_publish_path(path: str) -> bool:
 
 
 def _status_paths(output: str) -> list[str]:
+    # Porcelain -z keeps Korean names intact and separates both sides of renames.
     paths: list[str] = []
-    for line in output.splitlines():
-        if len(line) < 4:
+    records = iter(output.split("\0"))
+    for record in records:
+        if not record:
             continue
-        value = line[3:]
-        if " -> " in value:
-            value = value.rsplit(" -> ", 1)[1]
-        paths.append(value.strip('"'))
+        paths.append(record[3:])
+        if any(flag in record[:2] for flag in "RC"):
+            paths.append(next(records))
     return sorted(set(paths))
 
 
@@ -153,6 +156,7 @@ class BlogService:
         self.engine_factory = engine_factory or (lambda root, cfg: SyncEngine(root, cfg))
         self.enforce_git_safety = enforce_git_safety
         self._preview_cache: SyncResult | None = None
+        self._preview_at = 0.0
         self._cache_lock = threading.Lock()
         self._serve_process: subprocess.Popen[str] | None = None
 
@@ -165,12 +169,13 @@ class BlogService:
 
     def preview(self, force: bool = False) -> SyncResult:
         with self._cache_lock:
-            if self._preview_cache is not None and not force:
+            if self._preview_cache is not None and not force and time.monotonic() - self._preview_at < 60:
                 return self._preview_cache
         cfg = self.config()
         result = self.engine_factory(self.root, cfg).run(dry_run=True)
         with self._cache_lock:
             self._preview_cache = result
+            self._preview_at = time.monotonic()
         return result
 
     def apply(self) -> SyncResult:
@@ -253,7 +258,10 @@ class BlogService:
         }
 
     def snapshot(self, force: bool = False) -> dict[str, Any]:
-        result = self.preview(force=force)
+        with ThreadPoolExecutor(max_workers=2) as executor:
+            github = executor.submit(self.github_status)
+            git = executor.submit(self.git_status, fetch=self.enforce_git_safety)
+            result = self.preview(force=force)
         cfg = self.config()
         state = load_state(self.state_path)
         posts = [
@@ -295,8 +303,8 @@ class BlogService:
                 )
                 for key in ("added", "changed", "removed", "none", "unchanged")
             },
-            "git": self.git_status(fetch=self.enforce_git_safety),
-            "github": self.github_status(),
+            "git": git.result(),
+            "github": github.result(),
         }
 
     def _resolve(self, values: Iterable[str], result: SyncResult | None = None) -> list[SyncOutcome]:
@@ -561,7 +569,7 @@ class BlogService:
         branch_result = _run(["git", "branch", "--show-current"], self.root)
         branch = branch_result.stdout.strip() or "확인할 수 없음"
         raw_status = _run(
-            ["git", "status", "--porcelain=v1", "--untracked-files=all"], self.root
+            ["git", "status", "--porcelain=v1", "-z", "--untracked-files=all"], self.root
         )
         changes = _status_paths(raw_status.stdout)
         managed = [path for path in changes if _is_publish_path(path)]
@@ -600,10 +608,10 @@ class BlogService:
                     relation = "diverged"
         if relation == "ahead":
             committed = _run(
-                ["git", "diff", "--name-only", "refs/remotes/origin/main..HEAD"], self.root
+                ["git", "diff", "--name-only", "-z", "--no-renames", "refs/remotes/origin/main..HEAD"], self.root
             )
             if committed.returncode == 0:
-                ahead_paths = sorted(set(committed.stdout.splitlines()))
+                ahead_paths = sorted(set(committed.stdout.split("\0")) - {""})
         unrelated_ahead = [path for path in ahead_paths if not _is_publish_path(path)]
 
         labels = {
@@ -696,6 +704,8 @@ class BlogService:
         if status["relation"] != "behind":
             return CommandResult(False, "자동으로 가져올 수 없습니다", status["message"])
         result = _run(["git", "pull", "--ff-only", "origin", "main"], self.root)
+        if result.returncode == 0:
+            self.invalidate()
         return CommandResult(
             result.returncode == 0,
             "최신 상태를 가져왔습니다" if result.returncode == 0 else "최신 상태 가져오기 실패",
@@ -785,8 +795,8 @@ class BlogService:
             output.append(staged.stdout)
             if staged.returncode != 0:
                 return CommandResult(False, "파일 stage 실패", "commit하지 않았습니다.", "\n".join(output))
-            staged_paths = _run(["git", "diff", "--cached", "--name-only"], self.root)
-            unexpected = [path for path in staged_paths.stdout.splitlines() if not _is_publish_path(path)]
+            staged_paths = _run(["git", "diff", "--cached", "--name-only", "-z", "--no-renames"], self.root)
+            unexpected = [path for path in staged_paths.stdout.split("\0") if path and not _is_publish_path(path)]
             if unexpected:
                 return CommandResult(
                     False,
@@ -835,22 +845,28 @@ class BlogService:
                 "automatic": True,
                 "message": "GitHub CLI에 로그인되어 있지 않습니다.",
             }
-        recent = _run(
-            [gh, "run", "list", "--workflow", "pages-deploy.yml", "--limit", "1", "--json", "status,conclusion,name,createdAt,url"],
+        workflow = _run(
+            [gh, "api", "repos/{owner}/{repo}/actions/workflows/pages-deploy.yml", "--jq", ".state"],
             self.root,
         )
-        run = None
+        active = workflow.stdout.strip() == "active" if workflow.returncode == 0 else None
+        recent = _run(
+            [gh, "run", "list", "--workflow", "pages-deploy.yml", "--branch", "main",
+             "--limit", "5", "--json", "number,status,conclusion,event,createdAt,url"],
+            self.root,
+        )
+        runs = []
         if recent.returncode == 0:
             try:
-                values = json.loads(recent.stdout)
-                run = values[0] if values else None
+                runs = json.loads(recent.stdout)
             except json.JSONDecodeError:
                 pass
         return {
-            "available": True,
-            "message": "GitHub Actions를 사용할 수 있습니다.",
-            "automatic": True,
-            "recent": run,
+            "available": active is not False,
+            "message": "GitHub Actions가 비활성화되어 있습니다." if active is False else "GitHub CLI 연결됨",
+            "automatic": active,
+            "runs": runs,
+            "recent": runs[0] if runs else None,
         }
 
     def remote_workflow(self, mode: str) -> CommandResult:

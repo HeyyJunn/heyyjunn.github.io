@@ -1,0 +1,423 @@
+#about-app {
+  max-width: none;
+  height: 100dvh;
+  padding: 24px clamp(16px, 2.3vw, 40px);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-width: 0;
+  font-size: 14px;
+}
+#about-app [hidden] {
+  display: none !important;
+}
+#about-app button,
+#about-app select {
+  font-size: 13px;
+  padding: 7px 11px;
+  white-space: nowrap;
+  gap: 6px;
+}
+#about-app button[aria-pressed='true'],
+#about-app button.active {
+  background: #eaf1ff;
+  color: #2457cf;
+}
+#about-app h1 {
+  font-size: 25px;
+}
+#about-app p {
+  margin: 2px 0;
+  font-size: 14px;
+}
+#about-app button svg {
+  width: 16px;
+  height: 16px;
+}
+.about-heading,
+.about-line,
+.actions,
+.pane-head,
+.pane-foot,
+#toolbar,
+#tools,
+.dialog-head,
+.diff-controls,
+.view-actions {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+.about-heading,
+.dialog-head {
+  justify-content: space-between;
+}
+.about-heading,
+.about-line,
+.actions,
+.diff-controls {
+  flex-wrap: wrap;
+}
+.about-line,
+.pane-foot,
+#dirty,
+#image-note {
+  color: var(--muted);
+  font-size: 12px;
+}
+.about-line .view-actions,
+#width,
+#saved,
+#search,
+.pane-foot button {
+  margin-left: auto;
+}
+#about-app .about-line button,
+#about-app .pane-head button,
+#about-app .pane-foot button,
+#about-app #toolbar button {
+  font-size: 12px;
+  padding: 5px 8px;
+  background-color: transparent;
+  border-color: transparent;
+  border-radius: 6px;
+}
+#about-app button:not(.primary):hover:not(:disabled) {
+  background-color: #edf2ff;
+  color: #2354cf;
+}
+#about-app #full,
+#about-app #dark {
+  font-size: 19px;
+  line-height: 1;
+}
+#status {
+  font-weight: 650;
+  border-radius: 7px;
+  padding: 4px 9px;
+  color: #2753b5;
+  background: #e6eeff;
+}
+#status[data-tone='good'] {
+  background: #def7ee;
+  color: #087a57;
+}
+#status[data-tone='bad'],
+#message[data-tone='bad'] {
+  background: #ffece8;
+  color: #ae3339;
+}
+#message,
+#recovery {
+  padding: 7px 12px;
+  background: #e7f0ff;
+  color: #2454ae;
+  border-radius: 8px;
+  font-size: 13px;
+  max-height: 15vh;
+  overflow: auto;
+}
+#about-app #recovery button {
+  padding: 3px 6px;
+}
+.workspace {
+  flex: 1;
+  display: grid;
+  min-height: 0;
+  grid-template-columns: minmax(0, var(--ratio, 50%)) 7px minmax(0, 1fr);
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  overflow: hidden;
+}
+.workspace > section {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+#divider {
+  cursor: col-resize;
+  touch-action: none;
+  background: linear-gradient(
+    90deg,
+    transparent 3px,
+    var(--line) 3px 4px,
+    transparent 4px
+  );
+  display: grid;
+  place-content: center;
+}
+#divider:after {
+  content: '';
+  width: 3px;
+  height: 36px;
+  background: #c4cddd;
+  border-radius: 3px;
+}
+#divider:hover,
+#divider:focus {
+  background: #cddcff;
+}
+.pane-head,
+.pane-foot,
+#toolbar {
+  border-bottom: 1px solid var(--line);
+  min-height: 45px;
+  padding: 0 12px;
+  gap: 3px;
+}
+.pane-head b {
+  font:
+    600 13px ui-monospace,
+    monospace;
+  margin: 0 8px;
+}
+.pane-foot {
+  border-top: 1px solid var(--line);
+  border-bottom: none;
+  min-height: 36px;
+  background: #fafbfd;
+  gap: 10px;
+}
+#toolbar {
+  position: relative;
+  min-height: 39px;
+  padding: 0 6px;
+}
+#tools {
+  overflow: hidden;
+  gap: 0;
+  flex: 1;
+}
+#about-app #toolbar button {
+  font:
+    600 13px/1.2 ui-monospace,
+    monospace;
+  width: 32px;
+  flex: none;
+  padding: 6px 0;
+}
+#extra {
+  position: absolute;
+  right: 6px;
+  top: 100%;
+  z-index: 9;
+  padding: 8px;
+  display: grid;
+  grid-template-columns: repeat(4, 32px);
+  border-radius: 9px;
+  border: 1px solid var(--line);
+  background: white;
+  box-shadow: 0 5px 18px #1a355e19;
+}
+#editor,
+#preview {
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+}
+#editor .cm-editor {
+  height: 100%;
+  font-size: 14px;
+  letter-spacing: 0;
+  word-break: normal;
+}
+#editor .cm-scroller {
+  overflow: auto;
+  font-family: Menlo, Consolas, monospace;
+  line-height: 1.65;
+}
+#editor .cm-gutters {
+  color: #93a1b8;
+  background: #fafbfd;
+  border: 0;
+  padding: 0 5px;
+}
+#editor .cm-content {
+  padding: 14px 6px;
+}
+#editor .cm-focused {
+  outline: none;
+}
+#editor .cm-activeLine,
+#editor .cm-activeLineGutter {
+  background: #eff5ff;
+}
+#editor .cm-search input {
+  padding: 4px;
+  border-radius: 5px;
+}
+#image-note {
+  padding: 5px 12px;
+  background: #fff7de;
+  color: #805b13;
+  max-height: 70px;
+  overflow: auto;
+}
+#about-app:fullscreen,
+#about-app.expanded {
+  background: #f5f7fb;
+  margin: 0;
+  width: 100%;
+  padding: 12px;
+  position: fixed;
+  inset: 0;
+  z-index: 10;
+}
+#about-app:not([data-view='split']) .workspace {
+  grid-template-columns: 100%;
+}
+#about-app:not([data-view='split']) #divider,
+[data-view='edit'] #preview-pane,
+[data-view='preview'] #edit-pane {
+  display: none;
+}
+#about-app dialog {
+  width: min(1140px, 96vw);
+  max-height: 94dvh;
+  padding: 18px;
+}
+#about-app dialog[open] {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+#about-app .dialog-actions {
+  margin: 0;
+  justify-content: flex-end;
+}
+#diff,
+#log {
+  overflow: auto;
+  min-height: 100px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+#diff table {
+  table-layout: fixed;
+  min-width: 0;
+  width: 100%;
+  font:
+    12px/1.6 Menlo,
+    monospace;
+  letter-spacing: 0;
+}
+#diff td {
+  padding: 1px 6px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  border: none;
+  vertical-align: top;
+}
+#diff td.num {
+  width: 42px;
+  text-align: right;
+  color: #637085;
+  background: #f2f5fa;
+  user-select: none;
+}
+#diff .add {
+  background: #dafbe1;
+}
+#diff .del {
+  background: #ffebe9;
+}
+#diff .add mark {
+  background: #acf2bd;
+}
+#diff .del mark {
+  background: #ffc1bd;
+}
+#commit-fields label {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  justify-content: space-between;
+  margin: 4px 0;
+}
+#commit-fields input {
+  width: 75%;
+  padding: 6px;
+  font-size: 13px;
+}
+#merge {
+  width: 100%;
+  height: 18vh;
+  font: 13px monospace;
+}
+#log section {
+  padding: 12px;
+  border-bottom: 1px solid var(--line);
+  overflow-wrap: anywhere;
+}
+#log button {
+  margin: 6px 5px 0 0;
+}
+@media (max-width: 1100px) {
+  #about-app {
+    gap: 7px;
+    padding: 12px;
+  }
+  .pane-head {
+    padding: 0 4px;
+  }
+  #last {
+    display: none;
+  }
+}
+@media (max-width: 850px) {
+  body:has(#about-app) {
+    display: flex;
+    flex-direction: column;
+    height: 100dvh;
+  }
+  body:has(#about-app) > aside {
+    flex: none;
+  }
+  #about-app {
+    height: auto;
+    flex: 1;
+    min-height: 0;
+    padding: 8px;
+  }
+  #about-app h1 {
+    font-size: 20px;
+  }
+  #about-app .about-heading p,
+  #scroll,
+  #divider,
+  #about-app button[data-view='split'] {
+    display: none;
+  }
+  #about-app .workspace {
+    grid-template-columns: 100%;
+  }
+  #about-app[data-mobile='edit'] #preview-pane,
+  #about-app[data-mobile='preview'] #edit-pane {
+    display: none;
+  }
+  #about-app[data-mobile='edit'] #edit-pane,
+  #about-app[data-mobile='preview'] #preview-pane {
+    display: flex;
+  }
+  #about-app button {
+    font-size: 12px;
+    padding: 5px 6px;
+  }
+  .actions {
+    gap: 3px;
+  }
+  .about-line {
+    gap: 2px;
+  }
+  #about-app .pane-head button {
+    padding: 5px;
+  }
+  #about-app dialog {
+    padding: 10px;
+  }
+  #about-app .diff-controls select {
+    max-width: 100%;
+  }
+}

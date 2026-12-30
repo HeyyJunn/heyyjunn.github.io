@@ -37,3 +37,5 @@ assets/js/dist/*
 *~
 .DS_Store
 Thumbs.db
+
+!scripts/blog_admin/about/ui/package-lock.json
