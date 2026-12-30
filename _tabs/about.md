@@ -5,7 +5,7 @@ order: 3
 ---
 ## Minjun Kim
 
-Undergraduate Researcher, FoV Lab @ Chung-Ang University<br>B.S. Candidate in Data Science @ Myongji University<br>       
+Undergraduate Researcher, FoV Lab @ Chung-Ang University<br>B.S. Candidate in Data Science @ Myongji University (Seoul)<br>       
 
 [Website](https://heyyjunn.github.io/) · [GitHub](https://github.com/HeyyJunn) · [LinkedIn](https://www.linkedin.com/in/%EB%AF%BC%EC%A4%80-%EA%B9%80-8b2433352/) · [Email](mailto:xxanecdote@naver.com)
 
